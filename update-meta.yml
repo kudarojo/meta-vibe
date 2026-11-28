@@ -1,0 +1,37 @@
+name: Update Overwatch & Apex Meta
+
+on:
+  schedule:
+    # Каждую среду в 12:00 UTC (сразу после вторничных патчей Blizzard и Respawn)
+    - cron: '0 12 * * 3'
+  workflow_dispatch: # Кнопка ручного запуска в любой момент
+
+permissions:
+  contents: write
+
+jobs:
+  update-meta:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Update meta_data.json via Gemini API + Google Search
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/update_meta.py
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/meta_data.json
+          git diff --staged --quiet || (git commit -m "Auto-update Overwatch & Apex meta $(date -u +'%Y-%m-%d')" && git push)

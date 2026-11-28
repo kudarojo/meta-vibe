@@ -1,0 +1,3573 @@
+{
+  "updatedAt": "2026-11-28T17:35:00Z",
+  "ow": {
+    "seasonLabel": "Overwatch · Season 5 / 5.5 · Данные на 28 ноября 2026",
+    "sourcesMeta": {
+      "ml7": {
+        "name": "mL7",
+        "subtitle": "Overwatch Season 5 META Tier List (YouTube, 18.10.2026 · 103K+ просмотров)",
+        "note": "Фокус на универсальность в рейтинге. S-тир саппортов: Jetpack Cat, Doctrine, Sombra; ДПС: Tracer, Cassidy; Танки: D.Mon, D.Va, Orisa.",
+        "url": "https://www.youtube.com/watch?v=RxyBaon9K1A",
+        "urlLabel": "Разбор mL7 на YouTube"
+      },
+      "apply": {
+        "name": "Apply",
+        "subtitle": "Overwatch Season 5 Meta TIER LIST (YouTube, 24.10.2026 · 138K+ просмотров)",
+        "note": "High Elo рейтинг с правилом «1 S-тир на роль» (D.Va, Shion, Jetpack Cat). Widowmaker — вне тиров (зависит от карты).",
+        "url": "https://www.youtube.com/watch?v=IRej-EBOX6Q",
+        "urlLabel": "Разбор Apply на YouTube"
+      },
+      "kajor": {
+        "name": "Kajor",
+        "subtitle": "Overwatch Season 5 Tier List (YouTube, 16.10.2026 · 62K+ просмотров)",
+        "note": "Анализ под ранкед (NA/EU) с учетом хотфиксов и статистики. S-тир: D.Mon, Tracer, Doctrine.",
+        "url": "https://www.youtube.com/watch?v=RpFjQOKR9r0",
+        "urlLabel": "Разбор Kajor на YouTube"
+      },
+      "mobalytics": {
+        "name": "Mobalytics",
+        "subtitle": "Overwatch Tier List Season 5.5 (24.11.2026 · После хотфикса 5 ноября)",
+        "note": "Учитывает баффы Brawl-композиций (Junker Queen, Mauga, Reaper, Brigitte) и нерфы D.Mon, Doctrine и Sombra.",
+        "url": "https://mobalytics.gg/overwatch/tier-lists/standard",
+        "urlLabel": "Гайд Mobalytics S5.5"
+      },
+      "counterwatch": {
+        "name": "Counterwatch Live",
+        "subtitle": "Статистический тир-лист по Bayesian-shrunk Win Rate (28 сен — 28 ноя 2026, 5v5 All Ranks)",
+        "note": "Чистая статистика побед: S ≥ 53% WR, F < 47% WR. Лидеры: Torbjörn (56.5%), Vendetta (54.5%), Symmetra (54.2%).",
+        "url": "https://www.counterwatch.gg/stats/overwatch/tier-list",
+        "urlLabel": "Counterwatch Live Stats"
+      }
+    },
+    "heroes": [
+      {
+        "id": "torbjorn",
+        "name": "Torbjörn",
+        "role": "Damage",
+        "wr": 56.5,
+        "pr": 6,
+        "k": 16.3,
+        "d": 6.6,
+        "a": 0.6,
+        "tiers": {
+          "counterwatch": "S",
+          "ml7": "A",
+          "apply": "B",
+          "kajor": "B",
+          "mobalytics": "A"
+        },
+        "note": "Лидер винрейта Season 5 (56.5%). Турель отлично контрит мобильных дайверов и Jetpack Cat (mL7)."
+      },
+      {
+        "id": "vendetta",
+        "name": "Vendetta",
+        "role": "Damage",
+        "wr": 54.5,
+        "pr": 8,
+        "k": 16.3,
+        "d": 9.6,
+        "a": 1.7,
+        "tiers": {
+          "counterwatch": "S",
+          "ml7": "A",
+          "apply": "A",
+          "kajor": "A",
+          "mobalytics": "A"
+        },
+        "note": "Топ-2 по винрейту (54.5%). Сильна в паре с Zarya и против D.Va; главное — заходить скрытно (mL7)."
+      },
+      {
+        "id": "symmetra",
+        "name": "Symmetra",
+        "role": "Damage",
+        "wr": 54.2,
+        "pr": 3,
+        "k": 16.1,
+        "d": 7.6,
+        "a": 5.3,
+        "tiers": {
+          "counterwatch": "S",
+          "ml7": "B",
+          "apply": "D",
+          "kajor": "B",
+          "mobalytics": "B"
+        },
+        "note": "Высокий винрейт на узких картах (54.2%), но нерф дальности телепорта ударил по ее пикрейту в High Elo (Apply, Kajor)."
+      },
+      {
+        "id": "zenyatta",
+        "name": "Zenyatta",
+        "role": "Support",
+        "wr": 54,
+        "pr": 11,
+        "k": 13.4,
+        "d": 6.6,
+        "a": 16.4,
+        "tiers": {
+          "counterwatch": "S",
+          "ml7": "B",
+          "apply": "D",
+          "kajor": "B",
+          "mobalytics": "S"
+        },
+        "note": "54.0% WR в статистике и S-тир у Mobalytics S5.5. Огромная мощь на длинных картах вроде Route 66 (Kajor)."
+      },
+      {
+        "id": "reinhardt",
+        "name": "Reinhardt",
+        "role": "Tank",
+        "wr": 53.8,
+        "pr": 14,
+        "k": 15.9,
+        "d": 7,
+        "a": 1.7,
+        "tiers": {
+          "counterwatch": "S",
+          "ml7": "B",
+          "apply": "B",
+          "kajor": "B",
+          "mobalytics": "B"
+        },
+        "note": "Самый популярный танк (14% PR) с 53.8% WR. Особенно силен на King's Row (54.7% WR) с Mei/Lúcio."
+      },
+      {
+        "id": "junker-queen",
+        "name": "Junker Queen",
+        "role": "Tank",
+        "wr": 53.6,
+        "pr": 5,
+        "k": 18.8,
+        "d": 6.2,
+        "a": 7.9,
+        "tiers": {
+          "counterwatch": "S",
+          "ml7": "B",
+          "apply": "C",
+          "kajor": "C",
+          "mobalytics": "S"
+        },
+        "note": "Главный победитель патча 5.5 (+50 HP, КД Carnage 9→7 сек). Взлетела в S-тир Mobalytics (53.6% WR)."
+      },
+      {
+        "id": "domina",
+        "name": "Domina",
+        "role": "Tank",
+        "wr": 53.4,
+        "pr": 6,
+        "k": 19,
+        "d": 5.7,
+        "a": 3.3,
+        "tiers": {
+          "counterwatch": "S",
+          "ml7": "B",
+          "apply": "D",
+          "kajor": "B",
+          "mobalytics": "B"
+        },
+        "note": "Мощный поук-танк с 53.4% WR после баффов Season 5. Доминирует на Circuit Royal (Mobalytics)."
+      },
+      {
+        "id": "brigitte",
+        "name": "Brigitte",
+        "role": "Support",
+        "wr": 53.4,
+        "pr": 6,
+        "k": 10.8,
+        "d": 7.5,
+        "a": 12.5,
+        "tiers": {
+          "counterwatch": "S",
+          "ml7": "A",
+          "apply": "C",
+          "kajor": "A",
+          "mobalytics": "S"
+        },
+        "note": "Баффы 5.5 подняли ее в S-тир Mobalytics (53.4% WR). Лучший анти-дайв против Tracer, Genji и Winston."
+      },
+      {
+        "id": "venture",
+        "name": "Venture",
+        "role": "Damage",
+        "wr": 53.2,
+        "pr": 3,
+        "k": 15.6,
+        "d": 8.1,
+        "a": 1.5,
+        "tiers": {
+          "counterwatch": "S",
+          "ml7": "B",
+          "apply": "D",
+          "kajor": "B",
+          "mobalytics": "B"
+        },
+        "note": "Нишевый герой с 3% PR и 53.2% WR у мейнов; испытывает сложности против Jetpack Cat (Apply, Kajor)."
+      },
+      {
+        "id": "mei",
+        "name": "Mei",
+        "role": "Damage",
+        "wr": 53.1,
+        "pr": 9,
+        "k": 15.4,
+        "d": 7,
+        "a": 5.6,
+        "tiers": {
+          "counterwatch": "S",
+          "ml7": "A",
+          "apply": "B",
+          "kajor": "C",
+          "mobalytics": "B"
+        },
+        "note": "53.1% WR. Очень сильна на узких картах вроде King's Row и Neon Junction (mL7)."
+      },
+      {
+        "id": "genji",
+        "name": "Genji",
+        "role": "Damage",
+        "wr": 52.5,
+        "pr": 13,
+        "k": 16.9,
+        "d": 7.7,
+        "a": 0,
+        "tiers": {
+          "counterwatch": "A",
+          "ml7": "A",
+          "apply": "B",
+          "kajor": "A",
+          "mobalytics": "S"
+        },
+        "note": "После баффа Swift Strike до 60 урона держит 52.5% WR при 13% PR. Отличная синергия с дронами Doctrine."
+      },
+      {
+        "id": "winston",
+        "name": "Winston",
+        "role": "Tank",
+        "wr": 52.4,
+        "pr": 6,
+        "k": 19,
+        "d": 6.1,
+        "a": 3.9,
+        "tiers": {
+          "counterwatch": "A",
+          "ml7": "A",
+          "apply": "A",
+          "kajor": "A",
+          "mobalytics": "S"
+        },
+        "note": "Аптайм купола и перк Chain Lightning вывели Winston в S-тир Mobalytics и A+ у Kajor/Apply."
+      },
+      {
+        "id": "pharah",
+        "name": "Pharah",
+        "role": "Damage",
+        "wr": 52.3,
+        "pr": 5,
+        "k": 16.9,
+        "d": 7.7,
+        "a": 2.4,
+        "tiers": {
+          "counterwatch": "A",
+          "ml7": "B",
+          "apply": "C",
+          "kajor": "A",
+          "mobalytics": "A"
+        },
+        "note": "Выиграла от глобального нерфа размеров хитскан-пуль в Season 5 (52.3% WR)."
+      },
+      {
+        "id": "junkrat",
+        "name": "Junkrat",
+        "role": "Damage",
+        "wr": 52,
+        "pr": 12,
+        "k": 14.9,
+        "d": 7.7,
+        "a": 2.3,
+        "tiers": {
+          "counterwatch": "A",
+          "ml7": "A",
+          "apply": "C",
+          "kajor": "B",
+          "mobalytics": "A"
+        },
+        "note": "Перекрывает закрытые комнаты фланкерам и D.Mon на Neon Junction и Lijiang Tower (mL7, Kajor)."
+      },
+      {
+        "id": "lucio",
+        "name": "Lúcio",
+        "role": "Support",
+        "wr": 51.6,
+        "pr": 6,
+        "k": 11.5,
+        "d": 7.5,
+        "a": 9.3,
+        "tiers": {
+          "counterwatch": "A",
+          "ml7": "A",
+          "apply": "B",
+          "kajor": "A",
+          "mobalytics": "B"
+        },
+        "note": "Получил +1 сек к Sound Barrier. Солидный выбор для Brawl-композиций (mL7)."
+      },
+      {
+        "id": "doomfist",
+        "name": "Doomfist",
+        "role": "Tank",
+        "wr": 51.4,
+        "pr": 8,
+        "k": 18.3,
+        "d": 7.1,
+        "a": 4.1,
+        "tiers": {
+          "counterwatch": "B",
+          "ml7": "B",
+          "apply": "D",
+          "kajor": "A",
+          "mobalytics": "A"
+        },
+        "note": "После реворка Sombra лишился главного контрпика. Банрейт >30% в Master–Champion (Mobalytics)."
+      },
+      {
+        "id": "doctrine",
+        "name": "Doctrine",
+        "role": "Support",
+        "wr": 51.2,
+        "pr": 19,
+        "k": 9.9,
+        "d": 5.6,
+        "a": 14.9,
+        "tiers": {
+          "counterwatch": "B",
+          "ml7": "S",
+          "apply": "A",
+          "kajor": "S",
+          "mobalytics": "S"
+        },
+        "note": "Новый саппорт Season 5 (19% PR). Invigorating Drones ускоряют атаку союзников как мини-нано."
+      },
+      {
+        "id": "hazard",
+        "name": "Hazard",
+        "role": "Tank",
+        "wr": 51.1,
+        "pr": 3,
+        "k": 18.8,
+        "d": 6.4,
+        "a": 5.8,
+        "tiers": {
+          "counterwatch": "B",
+          "ml7": "A",
+          "apply": "B",
+          "kajor": "B",
+          "mobalytics": "A"
+        },
+        "note": "Гибкий танк с высоким бурстом; Jagged Wall нельзя отключить через EMP (mL7)."
+      },
+      {
+        "id": "illari",
+        "name": "Illari",
+        "role": "Support",
+        "wr": 51.1,
+        "pr": 4,
+        "k": 10.3,
+        "d": 6,
+        "a": 10.1,
+        "tiers": {
+          "counterwatch": "B",
+          "ml7": "F",
+          "apply": "D",
+          "kajor": "C",
+          "mobalytics": "A"
+        },
+        "note": "51.1% WR в статистике, но стримеры отмечают конкуренцию с Doctrine и нерф хитсканов."
+      },
+      {
+        "id": "wuyang",
+        "name": "Wuyang",
+        "role": "Support",
+        "wr": 51,
+        "pr": 7,
+        "k": 12,
+        "d": 6,
+        "a": 14.9,
+        "tiers": {
+          "counterwatch": "B",
+          "ml7": "A",
+          "apply": "C",
+          "kajor": "B",
+          "mobalytics": "B"
+        },
+        "note": "Самодостаточный саппорт с высоким спам-уроном на Hybrid и Escort картах (mL7)."
+      },
+      {
+        "id": "juno",
+        "name": "Juno",
+        "role": "Support",
+        "wr": 51,
+        "pr": 17,
+        "k": 12.4,
+        "d": 5.7,
+        "a": 14.2,
+        "tiers": {
+          "counterwatch": "B",
+          "ml7": "A",
+          "apply": "B",
+          "kajor": "A",
+          "mobalytics": "A"
+        },
+        "note": "Топ-5 по пикрейту (17% PR). Уменьшенный хитбокс и Speed Ring делают ее очень стабильной."
+      },
+      {
+        "id": "anran",
+        "name": "Anran",
+        "role": "Damage",
+        "wr": 50.9,
+        "pr": 10,
+        "k": 16,
+        "d": 8.9,
+        "a": 0.6,
+        "tiers": {
+          "counterwatch": "B",
+          "ml7": "A",
+          "apply": "C",
+          "kajor": "C",
+          "mobalytics": "B"
+        },
+        "note": "Дуэлянт с поджогом; хорошо работает против D.Va, но уступает в стабильности Tracer и Genji."
+      },
+      {
+        "id": "reaper",
+        "name": "Reaper",
+        "role": "Damage",
+        "wr": 50.8,
+        "pr": 8,
+        "k": 16.9,
+        "d": 7.7,
+        "a": 0,
+        "tiers": {
+          "counterwatch": "B",
+          "ml7": "A",
+          "apply": "C",
+          "kajor": "A",
+          "mobalytics": "S"
+        },
+        "note": "Баффы 5.5 подняли Reaper в S-тир Mobalytics. Отлично играет в Brawl с Junker Queen."
+      },
+      {
+        "id": "mizuki",
+        "name": "Mizuki",
+        "role": "Support",
+        "wr": 50.7,
+        "pr": 11,
+        "k": 10.4,
+        "d": 6.7,
+        "a": 9.6,
+        "tiers": {
+          "counterwatch": "B",
+          "ml7": "A",
+          "apply": "C",
+          "kajor": "B",
+          "mobalytics": "B"
+        },
+        "note": "11% PR. Ульта не сбивается EMP и блокирует проджектайлы; цепь останавливает D.Va (mL7)."
+      },
+      {
+        "id": "wrecking-ball",
+        "name": "Wrecking Ball",
+        "role": "Tank",
+        "wr": 50.4,
+        "pr": 3,
+        "k": 16,
+        "d": 5.2,
+        "a": 4.4,
+        "tiers": {
+          "counterwatch": "B",
+          "ml7": "B",
+          "apply": "B",
+          "kajor": "B",
+          "mobalytics": "C"
+        },
+        "note": "Реворк Sombra облегчил жизнь шару, но обилие CC удерживает его для специалистов."
+      },
+      {
+        "id": "sierra",
+        "name": "Sierra",
+        "role": "Damage",
+        "wr": 50.2,
+        "pr": 16,
+        "k": 17.7,
+        "d": 7.7,
+        "a": 1.6,
+        "tiers": {
+          "counterwatch": "B",
+          "ml7": "A",
+          "apply": "B",
+          "kajor": "D",
+          "mobalytics": "B"
+        },
+        "note": "Самый популярный ДПС по пикрейту (16% PR), но в GM+ сильно проседает по винрейту."
+      },
+      {
+        "id": "sombra",
+        "name": "Sombra",
+        "role": "Support",
+        "wr": 50.2,
+        "pr": 14,
+        "k": 13.9,
+        "d": 6.1,
+        "a": 16.9,
+        "tiers": {
+          "counterwatch": "B",
+          "ml7": "S",
+          "apply": "A",
+          "kajor": "A",
+          "mobalytics": "A"
+        },
+        "note": "Реворкнута в Поддержку (14% PR). Cyberspace и EMP выигрывают тимфайты, Translocator снимает дебаффы."
+      },
+      {
+        "id": "tracer",
+        "name": "Tracer",
+        "role": "Damage",
+        "wr": 50.2,
+        "pr": 8,
+        "k": 15.9,
+        "d": 7.1,
+        "a": 0,
+        "tiers": {
+          "counterwatch": "B",
+          "ml7": "S",
+          "apply": "B",
+          "kajor": "S",
+          "mobalytics": "S"
+        },
+        "note": "Вечный S-тир у mL7, Kajor и Mobalytics. Идеально синергирует с Doctrine, Sombra и Jetpack Cat."
+      },
+      {
+        "id": "moira",
+        "name": "Moira",
+        "role": "Support",
+        "wr": 50.2,
+        "pr": 25,
+        "k": 16.6,
+        "d": 6.2,
+        "a": 11.8,
+        "tiers": {
+          "counterwatch": "B",
+          "ml7": "B",
+          "apply": "C",
+          "kajor": "B",
+          "mobalytics": "B"
+        },
+        "note": "Абсолютный лидер по пикрейту в игре (25% PR). Огромная выживаемость и стабильный отхил."
+      },
+      {
+        "id": "sigma",
+        "name": "Sigma",
+        "role": "Tank",
+        "wr": 50,
+        "pr": 8,
+        "k": 17,
+        "d": 5.7,
+        "a": 2.2,
+        "tiers": {
+          "counterwatch": "B",
+          "ml7": "A",
+          "apply": "B",
+          "kajor": "B",
+          "mobalytics": "B"
+        },
+        "note": "Король поук-карт (Circuit Royal, Havana). Перк Levitation помогает занимать хайграунды."
+      },
+      {
+        "id": "ashe",
+        "name": "Ashe",
+        "role": "Damage",
+        "wr": 50,
+        "pr": 10,
+        "k": 14.8,
+        "d": 7,
+        "a": 0.9,
+        "tiers": {
+          "counterwatch": "B",
+          "ml7": "A",
+          "apply": "B",
+          "kajor": "A",
+          "mobalytics": "B"
+        },
+        "note": "10% PR. Сильна на открытых картах вроде Route 66 с B.O.B. и дронами Doctrine."
+      },
+      {
+        "id": "hanzo",
+        "name": "Hanzo",
+        "role": "Damage",
+        "wr": 50,
+        "pr": 9,
+        "k": 15.3,
+        "d": 7.4,
+        "a": 4.2,
+        "tiers": {
+          "counterwatch": "C",
+          "ml7": "B",
+          "apply": "C",
+          "kajor": "B",
+          "mobalytics": "B"
+        },
+        "note": "9% PR, 50.0% WR. Не задет нерфом хитсканов, но нестабилен против быстрой мобильной меты."
+      },
+      {
+        "id": "echo",
+        "name": "Echo",
+        "role": "Damage",
+        "wr": 49.7,
+        "pr": 6,
+        "k": 15.8,
+        "d": 7.6,
+        "a": 0.5,
+        "tiers": {
+          "counterwatch": "C",
+          "ml7": "B",
+          "apply": "B",
+          "kajor": "B",
+          "mobalytics": "B"
+        },
+        "note": "Сильна на вертикальных картах и в дайве с Winston/D.Va."
+      },
+      {
+        "id": "mercy",
+        "name": "Mercy",
+        "role": "Support",
+        "wr": 49.5,
+        "pr": 17,
+        "k": 1.5,
+        "d": 5.9,
+        "a": 17.5,
+        "tiers": {
+          "counterwatch": "C",
+          "ml7": "B",
+          "apply": "F",
+          "kajor": "C",
+          "mobalytics": "C"
+        },
+        "note": "17% PR, но стримеры ставят ее низко из-за малого числа целей для покета в дайв-мете."
+      },
+      {
+        "id": "mauga",
+        "name": "Mauga",
+        "role": "Tank",
+        "wr": 48.9,
+        "pr": 4,
+        "k": 17.9,
+        "d": 7.1,
+        "a": 6.1,
+        "tiers": {
+          "counterwatch": "C",
+          "ml7": "A",
+          "apply": "A",
+          "kajor": "B",
+          "mobalytics": "A"
+        },
+        "note": "Баффы брони и поджога в 5.5 вернули его в A-тир Mobalytics."
+      },
+      {
+        "id": "lifeweaver",
+        "name": "Lifeweaver",
+        "role": "Support",
+        "wr": 48.9,
+        "pr": 12,
+        "k": 7.1,
+        "d": 5.1,
+        "a": 12.9,
+        "tiers": {
+          "counterwatch": "C",
+          "ml7": "A",
+          "apply": "D",
+          "kajor": "C",
+          "mobalytics": "C"
+        },
+        "note": "12% PR и лучшая выживаемость среди саппортов (5.1 D/10)."
+      },
+      {
+        "id": "jetpack-cat",
+        "name": "Jetpack Cat",
+        "role": "Support",
+        "wr": 48.8,
+        "pr": 7,
+        "k": 12,
+        "d": 6,
+        "a": 12.6,
+        "tiers": {
+          "counterwatch": "C",
+          "ml7": "S",
+          "apply": "S",
+          "kajor": "A",
+          "mobalytics": "A"
+        },
+        "note": "Главный S-тир High Elo по мнению Apply и mL7. Перевозка союзников (Bastion, Orisa, Tracer) ломает карты."
+      },
+      {
+        "id": "ramattra",
+        "name": "Ramattra",
+        "role": "Tank",
+        "wr": 48.6,
+        "pr": 8,
+        "k": 17.6,
+        "d": 6.6,
+        "a": 2.6,
+        "tiers": {
+          "counterwatch": "C",
+          "ml7": "A",
+          "apply": "B",
+          "kajor": "B",
+          "mobalytics": "C"
+        },
+        "note": "Хорош на тесных картах вроде Lijiang Control Center, но проигрывает по темпу дайву."
+      },
+      {
+        "id": "shion",
+        "name": "Shion",
+        "role": "Damage",
+        "wr": 48.4,
+        "pr": 9,
+        "k": 15.9,
+        "d": 7.9,
+        "a": 1.6,
+        "tiers": {
+          "counterwatch": "D",
+          "ml7": "A",
+          "apply": "S",
+          "kajor": "A",
+          "mobalytics": "A"
+        },
+        "note": "Лучший ДПС по версии Apply (S-тир). Сочетает хитскан-урон с мобильностью фланкера на байке."
+      },
+      {
+        "id": "soldier-76",
+        "name": "Soldier: 76",
+        "role": "Damage",
+        "wr": 48.2,
+        "pr": 12,
+        "k": 17.1,
+        "d": 7.9,
+        "a": 1.1,
+        "tiers": {
+          "counterwatch": "D",
+          "ml7": "B",
+          "apply": "B",
+          "kajor": "A",
+          "mobalytics": "B"
+        },
+        "note": "12% PR. Надежный универсал для соло-ранкеда (особенно на New Queen Street)."
+      },
+      {
+        "id": "dmon",
+        "name": "D.Mon",
+        "role": "Tank",
+        "wr": 48,
+        "pr": 3,
+        "k": 16.4,
+        "d": 5.9,
+        "a": 2.8,
+        "tiers": {
+          "counterwatch": "D",
+          "ml7": "S",
+          "apply": "A",
+          "kajor": "S",
+          "mobalytics": "B"
+        },
+        "note": "S-тир у mL7 и Kajor; после нерфов 5.5 опустилась в B-тир Mobalytics."
+      },
+      {
+        "id": "widowmaker",
+        "name": "Widowmaker",
+        "role": "Damage",
+        "wr": 48,
+        "pr": 9,
+        "k": 13.5,
+        "d": 6.9,
+        "a": 2.8,
+        "tiers": {
+          "counterwatch": "D",
+          "ml7": "A",
+          "apply": "NA",
+          "kajor": "B",
+          "mobalytics": "B"
+        },
+        "note": "9% PR. Доминирует на Circuit Royal и Rialto, но слаба на New Junk City."
+      },
+      {
+        "id": "ana",
+        "name": "Ana",
+        "role": "Support",
+        "wr": 47.7,
+        "pr": 24,
+        "k": 9.1,
+        "d": 6.1,
+        "a": 11.1,
+        "tiers": {
+          "counterwatch": "D",
+          "ml7": "A",
+          "apply": "B",
+          "kajor": "A",
+          "mobalytics": "A"
+        },
+        "note": "Топ-2 по пикрейту (24% PR). Перки Speed Serum + Headhunter дают огромный керри-потенциал."
+      },
+      {
+        "id": "roadhog",
+        "name": "Roadhog",
+        "role": "Tank",
+        "wr": 47.6,
+        "pr": 8,
+        "k": 16.8,
+        "d": 5.9,
+        "a": 3.5,
+        "tiers": {
+          "counterwatch": "D",
+          "ml7": "B",
+          "apply": "C",
+          "kajor": "B",
+          "mobalytics": "B"
+        },
+        "note": "После реворка получил Trash Compactor против Biotic Grenade."
+      },
+      {
+        "id": "baptiste",
+        "name": "Baptiste",
+        "role": "Support",
+        "wr": 47.3,
+        "pr": 4,
+        "k": 9.4,
+        "d": 6.4,
+        "a": 11.5,
+        "tiers": {
+          "counterwatch": "D",
+          "ml7": "F",
+          "apply": "C",
+          "kajor": "B",
+          "mobalytics": "C"
+        },
+        "note": "Doctrine забрал его нишу, а для мобильности Baptiste зависит от Major-перка Rocket Boots."
+      },
+      {
+        "id": "freja",
+        "name": "Freja",
+        "role": "Damage",
+        "wr": 47.2,
+        "pr": 5,
+        "k": 14.9,
+        "d": 7.2,
+        "a": 0.4,
+        "tiers": {
+          "counterwatch": "D",
+          "ml7": "A",
+          "apply": "A",
+          "kajor": "B",
+          "mobalytics": "B"
+        },
+        "note": "Высокий бурст-урон (A-тир у Apply и в OWCS), но 225 HP снижают винрейт в ранкеде."
+      },
+      {
+        "id": "zarya",
+        "name": "Zarya",
+        "role": "Tank",
+        "wr": 47.2,
+        "pr": 4,
+        "k": 17.6,
+        "d": 6,
+        "a": 4.8,
+        "tiers": {
+          "counterwatch": "D",
+          "ml7": "A",
+          "apply": "C",
+          "kajor": "B",
+          "mobalytics": "A"
+        },
+        "note": "~28% банрейт в High Elo. Перк Spotter — лучший энейблер для Genji, Tracer и Vendetta."
+      },
+      {
+        "id": "cassidy",
+        "name": "Cassidy",
+        "role": "Damage",
+        "wr": 47.2,
+        "pr": 14,
+        "k": 15.7,
+        "d": 8.1,
+        "a": 1.7,
+        "tiers": {
+          "counterwatch": "D",
+          "ml7": "S",
+          "apply": "A",
+          "kajor": "A",
+          "mobalytics": "S"
+        },
+        "note": "14% PR. Лучший анти-дайв хитскан (S-тир у mL7 и Mobalytics) с перком Silver Bullet."
+      },
+      {
+        "id": "kiriko",
+        "name": "Kiriko",
+        "role": "Support",
+        "wr": 47,
+        "pr": 21,
+        "k": 8.2,
+        "d": 5.9,
+        "a": 13.9,
+        "tiers": {
+          "counterwatch": "D",
+          "ml7": "A",
+          "apply": "A",
+          "kajor": "A",
+          "mobalytics": "A"
+        },
+        "note": "Топ-3 по пикрейту (21% PR). Возврат 250 HP вернул ее в A-тир у всех стримеров."
+      },
+      {
+        "id": "emre",
+        "name": "Emre",
+        "role": "Damage",
+        "wr": 47,
+        "pr": 5,
+        "k": 15.8,
+        "d": 7.5,
+        "a": 0,
+        "tiers": {
+          "counterwatch": "D",
+          "ml7": "A",
+          "apply": "B",
+          "kajor": "B",
+          "mobalytics": "C"
+        },
+        "note": "Отличная синергия ульты с дронами Doctrine (mL7), но слаб против дайва."
+      },
+      {
+        "id": "bastion",
+        "name": "Bastion",
+        "role": "Damage",
+        "wr": 46.3,
+        "pr": 10,
+        "k": 16.4,
+        "d": 7.7,
+        "a": 1.8,
+        "tiers": {
+          "counterwatch": "F",
+          "ml7": "A",
+          "apply": "A",
+          "kajor": "B",
+          "mobalytics": "C"
+        },
+        "note": "В связке «Cat + Bastion» с Jetpack Cat — гроза High Elo (Apply, mL7)."
+      },
+      {
+        "id": "dva",
+        "name": "D.Va",
+        "role": "Tank",
+        "wr": 46,
+        "pr": 6,
+        "k": 18.4,
+        "d": 5.3,
+        "a": 6.4,
+        "tiers": {
+          "counterwatch": "F",
+          "ml7": "S",
+          "apply": "S",
+          "kajor": "A",
+          "mobalytics": "B"
+        },
+        "note": "46.0% WR в общем ранкеде, но S-тир у Apply и mL7 после баффа Micro Missiles."
+      },
+      {
+        "id": "orisa",
+        "name": "Orisa",
+        "role": "Tank",
+        "wr": 45.9,
+        "pr": 11,
+        "k": 17.6,
+        "d": 6.5,
+        "a": 3.6,
+        "tiers": {
+          "counterwatch": "F",
+          "ml7": "S",
+          "apply": "A",
+          "kajor": "A",
+          "mobalytics": "A"
+        },
+        "note": "11% PR. Главный контрпик-танк против Doomfist и Hazard; в паре с Jetpack Cat решает проблему мобильности."
+      },
+      {
+        "id": "sojourn",
+        "name": "Sojourn",
+        "role": "Damage",
+        "wr": 45,
+        "pr": 9,
+        "k": 16.2,
+        "d": 7.8,
+        "a": 0.3,
+        "tiers": {
+          "counterwatch": "F",
+          "ml7": "A",
+          "apply": "A",
+          "kajor": "A",
+          "mobalytics": "A"
+        },
+        "note": "9% PR. A-тир у всех стримеров благодаря рельсе, ульте Overclock и перкам Overcharged + Dual Thrusters."
+      }
+    ],
+    "maps": [
+      {
+        "rank": 1,
+        "name": "Grímsvötn",
+        "mode": "Escort",
+        "pickShare": 6.3,
+        "matches": 370251,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps",
+        "comp": {
+          "poke": 49.4,
+          "rush": 49.9,
+          "dive": 50.1
+        },
+        "topHeroes": [
+          "Vendetta (55.7%)",
+          "Torbjörn (55.3%)",
+          "Reinhardt (54.7%)"
+        ],
+        "tip": "Самая популярная карта Season 5. Архетипы сбалансированы (Dive 50.1%, Rush 49.9%)."
+      },
+      {
+        "rank": 2,
+        "name": "King's Row",
+        "mode": "Hybrid",
+        "pickShare": 5.3,
+        "matches": 360371,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps/kings-row",
+        "comp": {
+          "poke": 49.9,
+          "rush": 49.7,
+          "dive": 49.9
+        },
+        "topHeroes": [
+          "Torbjörn (55.9%)",
+          "Reinhardt (54.7%)",
+          "Domina (54.3%)",
+          "Zenyatta (54.2%)",
+          "Mei (53.6%)"
+        ],
+        "tip": "Классика Brawl-игры: Reinhardt, Mei и Junker Queen отлично контролируют узкие улицы."
+      },
+      {
+        "rank": 3,
+        "name": "Eichenwalde",
+        "mode": "Hybrid",
+        "pickShare": 4.7,
+        "matches": 317721,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps",
+        "tip": "Высокие позиции на второй точке замка и узкий проход на первой."
+      },
+      {
+        "rank": 4,
+        "name": "Lijiang Tower",
+        "mode": "Control",
+        "pickShare": 4.6,
+        "matches": 310300,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps",
+        "topHeroes": [
+          "Junkrat (IGN/Kajor)",
+          "Ramattra (Kajor)",
+          "Symmetra (Kajor)"
+        ],
+        "tip": "На узкой точке Control Center отлично работают Junkrat, Ramattra и Symmetra."
+      },
+      {
+        "rank": 5,
+        "name": "Rialto",
+        "mode": "Escort",
+        "pickShare": 4.4,
+        "matches": 294785,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps/rialto",
+        "comp": {
+          "poke": 49.9,
+          "rush": 49.8,
+          "dive": 49.9
+        },
+        "topHeroes": [
+          "Torbjörn (56.0%)",
+          "Zenyatta (54.6%)",
+          "Reinhardt (54.5%)",
+          "Domina (54.4%)",
+          "Mei (54.2%)"
+        ],
+        "tip": "Длинные прострелы у мостов и каналов; Torbjörn, Zenyatta и Widowmaker сильны здесь."
+      },
+      {
+        "rank": 6,
+        "name": "Ilios",
+        "mode": "Control",
+        "pickShare": 4.3,
+        "matches": 293738,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps",
+        "topHeroes": [
+          "Jetpack Cat + Orisa (Apply)"
+        ],
+        "tip": "На Lighthouse контроль хайграунда решает исход боя."
+      },
+      {
+        "rank": 7,
+        "name": "Hollywood",
+        "mode": "Hybrid",
+        "pickShare": 4.2,
+        "matches": 286200,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps"
+      },
+      {
+        "rank": 8,
+        "name": "Route 66",
+        "mode": "Escort",
+        "pickShare": 3.9,
+        "matches": 260655,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps",
+        "topHeroes": [
+          "Ashe (mL7)",
+          "Zenyatta (Kajor)"
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "Nepal",
+        "mode": "Control",
+        "pickShare": 3.7,
+        "matches": 248227,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps"
+      },
+      {
+        "rank": 10,
+        "name": "Circuit Royal",
+        "mode": "Escort",
+        "pickShare": 3.7,
+        "matches": 247878,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps",
+        "topHeroes": [
+          "Sigma (Mobalytics)",
+          "Domina (Mobalytics)",
+          "Widowmaker (IGN)"
+        ],
+        "tip": "Главная поук-карта игры с длинными прямыми линиями огня."
+      },
+      {
+        "rank": 11,
+        "name": "Colosseo",
+        "mode": "Push",
+        "pickShare": 3.7,
+        "matches": 246836,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps"
+      },
+      {
+        "rank": 12,
+        "name": "Midtown",
+        "mode": "Hybrid",
+        "pickShare": 3.6,
+        "matches": 243809,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps"
+      },
+      {
+        "rank": 13,
+        "name": "Neon Junction",
+        "mode": "Hybrid",
+        "pickShare": 3.5,
+        "matches": 239647,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps",
+        "topHeroes": [
+          "Junkrat (mL7/Kajor)",
+          "Mei (mL7)",
+          "Shion (Apply)"
+        ]
+      },
+      {
+        "rank": 14,
+        "name": "Dorado",
+        "mode": "Escort",
+        "pickShare": 3.3,
+        "matches": 223653,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps"
+      },
+      {
+        "rank": 15,
+        "name": "Havana",
+        "mode": "Escort",
+        "pickShare": 3.3,
+        "matches": 220516,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps",
+        "topHeroes": [
+          "Sigma (Mobalytics)",
+          "Widowmaker (Mobalytics)"
+        ]
+      },
+      {
+        "rank": 16,
+        "name": "Paraíso",
+        "mode": "Hybrid",
+        "pickShare": 3.3,
+        "matches": 220085,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps"
+      },
+      {
+        "rank": 17,
+        "name": "Blizzard World",
+        "mode": "Hybrid",
+        "pickShare": 3.1,
+        "matches": 208375,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps"
+      },
+      {
+        "rank": 18,
+        "name": "Watchpoint: Gibraltar",
+        "mode": "Escort",
+        "pickShare": 3.1,
+        "matches": 207151,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps",
+        "tip": "Экстремальная вертикальность — идеальна для Dive (Winston, D.Va, Echo)."
+      },
+      {
+        "rank": 19,
+        "name": "Busan",
+        "mode": "Control",
+        "pickShare": 2.7,
+        "matches": 179432,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps",
+        "topHeroes": [
+          "Ashe (mL7)"
+        ]
+      },
+      {
+        "rank": 20,
+        "name": "Junkertown",
+        "mode": "Escort",
+        "pickShare": 2.6,
+        "matches": 176127,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps"
+      },
+      {
+        "rank": 21,
+        "name": "Oasis",
+        "mode": "Control",
+        "pickShare": 2.6,
+        "matches": 174785,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps"
+      },
+      {
+        "rank": 22,
+        "name": "Shambali Monastery",
+        "mode": "Escort",
+        "pickShare": 2.5,
+        "matches": 170321,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps"
+      },
+      {
+        "rank": 23,
+        "name": "New Queen Street",
+        "mode": "Push",
+        "pickShare": 2.5,
+        "matches": 169920,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps",
+        "topHeroes": [
+          "Soldier: 76 (IGN)"
+        ]
+      },
+      {
+        "rank": 24,
+        "name": "Suravasa",
+        "mode": "Flashpoint",
+        "pickShare": 2.4,
+        "matches": 164227,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps"
+      },
+      {
+        "rank": 25,
+        "name": "Esperança",
+        "mode": "Push",
+        "pickShare": 2.4,
+        "matches": 161780,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps"
+      },
+      {
+        "rank": 26,
+        "name": "Samoa",
+        "mode": "Control",
+        "pickShare": 2.3,
+        "matches": 152932,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps"
+      },
+      {
+        "rank": 27,
+        "name": "Numbani",
+        "mode": "Hybrid",
+        "pickShare": 2.1,
+        "matches": 138927,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps"
+      },
+      {
+        "rank": 28,
+        "name": "Runasapi",
+        "mode": "Push",
+        "pickShare": 1.9,
+        "matches": 130963,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps"
+      },
+      {
+        "rank": 29,
+        "name": "Antarctic Peninsula",
+        "mode": "Control",
+        "pickShare": 1.8,
+        "matches": 121782,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps"
+      },
+      {
+        "rank": 30,
+        "name": "Aatlis",
+        "mode": "Flashpoint",
+        "pickShare": 1.6,
+        "matches": 111025,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps"
+      },
+      {
+        "rank": 31,
+        "name": "New Junk City",
+        "mode": "Flashpoint",
+        "pickShare": 1.6,
+        "matches": 106068,
+        "url": "https://www.counterwatch.gg/stats/overwatch/maps",
+        "topHeroes": [
+          "Junker Queen (IGN)",
+          "Junkrat (Kajor)"
+        ]
+      }
+    ],
+    "perks": {
+      "dva": {
+        "minor": [
+          {
+            "name": "Extended Boosters",
+            "desc": "Попадание Boosters дает +40% урона и +0.5 сек полета."
+          },
+          {
+            "name": "Bunny Power",
+            "desc": "Катапультирование дает 75 overhealth, радиус Call Mech +50%."
+          }
+        ],
+        "major": [
+          {
+            "name": "Shield System",
+            "desc": "150 HP в щиты; Defense Matrix восстанавливает щиты на 25% от поглощенного урона."
+          },
+          {
+            "name": "Precision Fusion",
+            "desc": "Перезарядка снижает разброс Fusion Cannons на 75% на 3 сек."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Dexerto & Esports Insider"
+      },
+      "domina": {
+        "minor": [
+          {
+            "name": "Extended Power",
+            "desc": "Увеличивает дальность Photon Magnum на 20%."
+          }
+        ],
+        "major": [
+          {
+            "name": "Disruptive Detonation",
+            "desc": "Взрыв Crystal Charge замедляет врагов на 30% на 2 сек."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Dexerto"
+      },
+      "doomfist": {
+        "minor": [
+          {
+            "name": "Survival of the Fittest",
+            "desc": "+25 overhealth за убийство, максимум overhealth +50."
+          },
+          {
+            "name": "One-Two",
+            "desc": "Удар в стену перезаряжает Hand Cannon и добавляет +2 патрона."
+          }
+        ],
+        "major": [
+          {
+            "name": "Power Matrix",
+            "desc": "Power Block поглощает проджектайлы в первые 0.8–1.0 сек."
+          },
+          {
+            "name": "Aftershock",
+            "desc": "Seismic Slam замедляет врагов на 40% на 2 сек."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Dexerto & Esports Insider"
+      },
+      "hazard": {
+        "minor": [
+          {
+            "name": "Anarchic Zeal",
+            "desc": "Шипы Spike Guard получают 30% вампиризма."
+          },
+          {
+            "name": "Deep Leap",
+            "desc": "Дальность Violent Leap увеличена на 15%."
+          }
+        ],
+        "major": [
+          {
+            "name": "Reconstitution",
+            "desc": "Попадания Jagged Wall заряжают Spike Guard на 25 энергии."
+          },
+          {
+            "name": "Explosive Impalements",
+            "desc": "Bonespur помечает шипами; ближний бой взрывает их на 40 урона."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Esports Insider"
+      },
+      "junker-queen": {
+        "minor": [
+          {
+            "name": "Battle Shout",
+            "desc": "Commanding Shout перезаряжает дробовик и ускоряет перезарядку союзников на 50%."
+          },
+          {
+            "name": "Rampant Charge",
+            "desc": "Unstoppable и -6 сек ко всем КД при Rampage."
+          }
+        ],
+        "major": [
+          {
+            "name": "Savage Satiation",
+            "desc": "Начальный удар Carnage получает 100% вампиризма."
+          },
+          {
+            "name": "Willy-Willy",
+            "desc": "Возврат Jagged Blade +100% радиуса и +30 урона."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Mobalytics S5.5 & Esports Insider"
+      },
+      "mauga": {
+        "minor": [
+          {
+            "name": "Kinetic Bandolier",
+            "desc": "Overrun перезаряжает до 150 патронов во время рывка."
+          },
+          {
+            "name": "Pyromaniac",
+            "desc": "Поджог врагов из Incendiary Chaingun дает 50 overhealth."
+          }
+        ],
+        "major": [
+          {
+            "name": "Firewalker",
+            "desc": "Overrun поджигает задетых врагов."
+          },
+          {
+            "name": "Combat Fuel",
+            "desc": "Криты дают +3 overhealth к следующему Cardiac Overdrive (до 150)."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Kajor & Esports Insider"
+      },
+      "orisa": {
+        "minor": [
+          {
+            "name": "Mobile Fortification",
+            "desc": "Во время Fortify нет штрафа скорости и перегрева."
+          },
+          {
+            "name": "Defense Protocol",
+            "desc": "Восстанавливает 100 HP/сек при зарядке Terra Surge."
+          }
+        ],
+        "major": [
+          {
+            "name": "Protective Barrier",
+            "desc": "Заменяет Javelin Spin на защитный барьер."
+          },
+          {
+            "name": "Charged Javelin",
+            "desc": "Energy Javelin можно заряжать для скорости и пробивания."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Esports Insider"
+      },
+      "ramattra": {
+        "minor": [
+          {
+            "name": "Void Surge",
+            "desc": "Void Accelerator выпускает залп из 6 доп. снарядов."
+          },
+          {
+            "name": "Relentless Form",
+            "desc": "Убийства в Nemesis Form продлевают ее на 1 сек."
+          }
+        ],
+        "major": [
+          {
+            "name": "Nanite Repair",
+            "desc": "Лечит Ramattra на 75 HP/сек внутри Ravenous Vortex."
+          },
+          {
+            "name": "Vengeful Vortex",
+            "desc": "Повторное E в воздухе взрывает Vortex на 50 урона и тянет вниз."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Esports Insider"
+      },
+      "reinhardt": {
+        "minor": [
+          {
+            "name": "Barrier Re-charge",
+            "desc": "Рывок Charge восстанавливает щит на 200 ед./сек."
+          },
+          {
+            "name": "Crusader's Fire",
+            "desc": "Возвращает заряд Fire Strike при оглушении (до 3)."
+          }
+        ],
+        "major": [
+          {
+            "name": "Shield Slam",
+            "desc": "С активным щитом ЛКМ наносит урон и отбрасывает."
+          },
+          {
+            "name": "Ignited Fury",
+            "desc": "Попадание Fire Strike дает +25% скорости атаки на 2 сек."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Esports Insider"
+      },
+      "roadhog": {
+        "minor": [
+          {
+            "name": "Scrap Hook",
+            "desc": "Попадание Chain Hook перезаряжает 2 патрона."
+          },
+          {
+            "name": "Shrapnel Launcher",
+            "desc": "Дальность ПКМ +50%, разброс -25%."
+          }
+        ],
+        "major": [
+          {
+            "name": "Invigorate",
+            "desc": "Take A Breather ускоряет Roadhog на 30%."
+          },
+          {
+            "name": "Pulled Pork",
+            "desc": "До 250 overhealth за дистанцию притягивания крюком."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Esports Insider"
+      },
+      "sigma": {
+        "minor": [
+          {
+            "name": "Hyper Regeneration",
+            "desc": "50% урона Hyperspheres восстанавливает прочность барьера."
+          },
+          {
+            "name": "Kinetic Cycle",
+            "desc": "Поглощение Kinetic Grasp сокращает КД Accretion."
+          }
+        ],
+        "major": [
+          {
+            "name": "Levitation",
+            "desc": "Удержание двойного прыжка позволяет левитировать вверх."
+          },
+          {
+            "name": "Hyper Strike",
+            "desc": "Каждые 5 прямых попаданий усиливают следующий мили-удар."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Mobalytics S5.5 & Esports Insider"
+      },
+      "winston": {
+        "minor": [
+          {
+            "name": "Heavy Landing",
+            "desc": "В Primal Rage урон и радиус Jump Pack растут до +75%."
+          },
+          {
+            "name": "Barrier Toss",
+            "desc": "Winston бросает купол вперед при активации."
+          }
+        ],
+        "major": [
+          {
+            "name": "Chain Lightning",
+            "desc": "Полностью заряженный ПКМ отскакивает до 2 доп. целей."
+          },
+          {
+            "name": "Revitalizing Barrier",
+            "desc": "Купол лечит союзников внутри на 30 HP/сек."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Apply, Kajor & Esports Insider"
+      },
+      "wrecking-ball": {
+        "minor": [
+          {
+            "name": "Pack Rat",
+            "desc": "Аптечки восстанавливают на 100 HP больше."
+          },
+          {
+            "name": "Steamroller",
+            "desc": "Столкновения в шаре наносят +100% урона по танкам."
+          }
+        ],
+        "major": [
+          {
+            "name": "Adaptive Barrier",
+            "desc": "Adaptive Shield создает барьер на 1.5 сек."
+          },
+          {
+            "name": "Hang Time",
+            "desc": "Piledriver дает контроль в воздухе и до +50% урона."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Esports Insider"
+      },
+      "zarya": {
+        "minor": [
+          {
+            "name": "Energy Converter",
+            "desc": "Попадания ПКМ генерируют 3 энергии."
+          },
+          {
+            "name": "Jump-Ups",
+            "desc": "Отдача ПКМ для прыжков увеличена на 75%."
+          }
+        ],
+        "major": [
+          {
+            "name": "Spotter",
+            "desc": "Projected Barrier запускает регенерацию и +25% скорости союзнику."
+          },
+          {
+            "name": "Energy Lance",
+            "desc": "Луч пробивает врагов при энергии выше 50."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Mobalytics S5.5 & Esports Insider"
+      },
+      "dmon": {
+        "minor": [
+          {
+            "name": "Базовые Minor-перки S5",
+            "desc": "Обновляются в патчах Season 5."
+          }
+        ],
+        "major": [
+          {
+            "name": "Focused Fusion",
+            "desc": "Усиливает дальний огонь Portable Fusion Repeater."
+          },
+          {
+            "name": "Overstrike",
+            "desc": "Восстанавливает 105 HP при попадании Surging Strike."
+          }
+        ],
+        "metaMinor": null,
+        "metaMajor": 0,
+        "source": "IGN & Mobalytics S5.5"
+      },
+      "anran": {
+        "minor": [
+          {
+            "name": "Smoulder",
+            "desc": "Подожженные враги горят на 1.5 сек дольше."
+          }
+        ],
+        "major": [
+          {
+            "name": "Hungering Blaze",
+            "desc": "Отхил последующих ударов Dancing Blaze +25."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Dexerto"
+      },
+      "ashe": {
+        "minor": [
+          {
+            "name": "Remote Detonator",
+            "desc": "Повторное E взрывает Dynamite через 0.5 сек."
+          },
+          {
+            "name": "Sidewinder",
+            "desc": "Coach Gun отталкивает на 12% дальше."
+          }
+        ],
+        "major": [
+          {
+            "name": "Viper's Sting",
+            "desc": "2 попадания в прицеле: +25 урона и 2 патрона."
+          },
+          {
+            "name": "Airburst",
+            "desc": "Радиус Dynamite в воздухе +40%, возвращает 3 патрона."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Dexerto & Esports Insider"
+      },
+      "bastion": {
+        "minor": [
+          {
+            "name": "Configuration Reload",
+            "desc": "Сбрасывает КД гранаты при смене конфигурации."
+          },
+          {
+            "name": "Armored Artillery",
+            "desc": "Ульта дает 300 временного overhealth."
+          }
+        ],
+        "major": [
+          {
+            "name": "Self-Repair",
+            "desc": "Нажатие E быстро восстанавливает здоровье."
+          },
+          {
+            "name": "Lindholm Explosives",
+            "desc": "Режим Assault стреляет взрывными снарядами."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Dexerto & Esports Insider"
+      },
+      "cassidy": {
+        "minor": [
+          {
+            "name": "Bang Bang",
+            "desc": "Второй Flashbang летит дальше (оба -40% урона)."
+          },
+          {
+            "name": "Even the Odds",
+            "desc": "Регенерирует 30 HP/сек за каждую цель в Deadeye."
+          }
+        ],
+        "major": [
+          {
+            "name": "Silver Bullet",
+            "desc": "ПКМ заменен на пробивающий выстрел с кровотечением."
+          },
+          {
+            "name": "Gun Slingin'",
+            "desc": "Криты из ЛКМ сокращают КД Combat Roll на 3 сек."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "IGN, Apply & Esports Insider"
+      },
+      "echo": {
+        "minor": [
+          {
+            "name": "Focused Rush",
+            "desc": "Дальность луча +4 м, скорость +10%."
+          },
+          {
+            "name": "Partial Scan",
+            "desc": "Duplicate начинается с 50% заряда ульты."
+          }
+        ],
+        "major": [
+          {
+            "name": "Full Salvo",
+            "desc": "Sticky Bombs выпускает на 50% больше бомб."
+          },
+          {
+            "name": "High Beams",
+            "desc": "Убийства лучом сбрасывают КД Flight."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Mobalytics S5.5 & Esports Insider"
+      },
+      "genji": {
+        "minor": [
+          {
+            "name": "Swift Cuts",
+            "desc": "Ближний бой сокращает КД Swift Strike на 3 сек."
+          },
+          {
+            "name": "Dragon's Thirst",
+            "desc": "Удары Dragonblade получают 30% вампиризма."
+          }
+        ],
+        "major": [
+          {
+            "name": "Blade Twisting",
+            "desc": "Swift Strike наносит +25 доп. урона целям ниже 50% HP."
+          },
+          {
+            "name": "Meditation",
+            "desc": "Регенерирует 35 HP/сек во время Deflect."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Esports Insider"
+      },
+      "junkrat": {
+        "minor": [
+          {
+            "name": "Mine Recycling",
+            "desc": "Добивания миной восстанавливают один заряд."
+          },
+          {
+            "name": "Nitro Boost",
+            "desc": "Ускоряет RIP-Tire (-50% урона)."
+          }
+        ],
+        "major": [
+          {
+            "name": "Frag Cannon",
+            "desc": "Скорость снарядов +40%, макс. патронов -1."
+          },
+          {
+            "name": "Bomb Voyage",
+            "desc": "После прыжка на мине +35% скорости атаки на 3 сек."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Esports Insider"
+      },
+      "mei": {
+        "minor": [
+          {
+            "name": "Skating Rink",
+            "desc": "Союзники в Blizzard получают +25% скорости и 50 HP/сек."
+          },
+          {
+            "name": "Glacial Propulsion",
+            "desc": "Двойной прыжок создает ледяную колонну."
+          }
+        ],
+        "major": [
+          {
+            "name": "Cryo-Storm",
+            "desc": "Cryo-Freeze замедляет и наносит 70 урона/сек вокруг."
+          },
+          {
+            "name": "Deep Freeze",
+            "desc": "ЛКМ замораживает врагов при непрерывном попадании."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Esports Insider"
+      },
+      "pharah": {
+        "minor": [
+          {
+            "name": "Helix Shields",
+            "desc": "125 HP в щиты; прямые попадания запускают регенерацию."
+          },
+          {
+            "name": "Drift Thrusters",
+            "desc": "Позволяет двигаться во время Barrage."
+          }
+        ],
+        "major": [
+          {
+            "name": "Sky Spy",
+            "desc": "Concussive Blast подсвечивает цели; следующая ракета +30% урона."
+          },
+          {
+            "name": "Fuel Stores",
+            "desc": "Jet Dash дает 50% топлива, сверхтопливо +100%."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Esports Insider"
+      },
+      "reaper": {
+        "minor": [
+          {
+            "name": "Lingering Wraith",
+            "desc": "Выход из Wraith Form дает +40% скорости на 2 сек."
+          },
+          {
+            "name": "Soul Reaving",
+            "desc": "Сферы душ с врагов восстанавливают 50 HP."
+          }
+        ],
+        "major": [
+          {
+            "name": "Dire Triggers",
+            "desc": "ПКМ стреляет точным дальнобойным залпом."
+          },
+          {
+            "name": "Shadow Blink",
+            "desc": "Каст и КД Shadow Step на 25% быстрее (-25% дальность)."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Esports Insider"
+      },
+      "sojourn": {
+        "minor": [
+          {
+            "name": "Overcharged",
+            "desc": "Макс. энергия Railgun +50 во время Overclock."
+          },
+          {
+            "name": "Deceleration Field",
+            "desc": "Disruptor Shot замедляет врагов на 25%."
+          }
+        ],
+        "major": [
+          {
+            "name": "Dual Thrusters",
+            "desc": "Второй заряд Power Slide с горизонтальным рывком."
+          },
+          {
+            "name": "Friction Generators",
+            "desc": "Скольжение генерирует до 50 энергии."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "IGN, mL7 & Esports Insider"
+      },
+      "soldier-76": {
+        "minor": [
+          {
+            "name": "Recycled Pulse Munitions",
+            "desc": "Попадание Helix Rockets перезаряжает 15 патронов."
+          },
+          {
+            "name": "Tactical Salvo",
+            "desc": "КД Helix Rockets -80% во время Tactical Visor."
+          }
+        ],
+        "major": [
+          {
+            "name": "Agility Training",
+            "desc": "Скорость Sprint +20%, перезарядка на бегу."
+          },
+          {
+            "name": "Stim Pack",
+            "desc": "Заменяет Biotic Field: 30 HP/сек и +20% скорости атаки."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Esports Insider"
+      },
+      "torbjorn": {
+        "minor": [
+          {
+            "name": "Fully Loaded",
+            "desc": "Overload полностью пополняет боезапас Rivet Gun."
+          },
+          {
+            "name": "Hammer Time",
+            "desc": "+20% скорости с молотом в руках."
+          }
+        ],
+        "major": [
+          {
+            "name": "Anchor Bolts",
+            "desc": "Дальность броска турели +50%, крепление на стены и потолки."
+          },
+          {
+            "name": "Overloaded Turret",
+            "desc": "Overload улучшает турель на 5 сек."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Apply & Esports Insider"
+      },
+      "tracer": {
+        "minor": [
+          {
+            "name": "Blink Packs",
+            "desc": "Аптечки восстанавливают 1 заряд Blink."
+          },
+          {
+            "name": "Kinetic Reload",
+            "desc": "Удары в ближнем бою дают 20 патронов."
+          }
+        ],
+        "major": [
+          {
+            "name": "Flashback",
+            "desc": "Recall ускоряет восстановление Blink на 150% на 3 сек."
+          },
+          {
+            "name": "Quantum Entanglement",
+            "desc": "Recall дает 50 overhealth и 20 патронов."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Esports Insider"
+      },
+      "ana": {
+        "minor": [
+          {
+            "name": "Speed Serum",
+            "desc": "Nano Boost дает +30–40% скорости и Ana, и цели."
+          },
+          {
+            "name": "Groggy",
+            "desc": "Проснувшиеся после Sleep Dart замедлены и получают 50 урона."
+          }
+        ],
+        "major": [
+          {
+            "name": "Headhunter",
+            "desc": "Biotic Rifle может наносить критические хедшоты."
+          },
+          {
+            "name": "Biotic Bounce",
+            "desc": "Biotic Grenade отскакивает и взрывается второй раз."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Dexerto, mL7 & Kajor"
+      },
+      "baptiste": {
+        "minor": [
+          {
+            "name": "Automated Healing",
+            "desc": "Способности активируют плечевую турель (до 3 выстрелов союзникам)."
+          },
+          {
+            "name": "Biotic Reloader",
+            "desc": "Очередь перезаряжает гранату; граната дает 3 патрона."
+          }
+        ],
+        "major": [
+          {
+            "name": "Rocket Boots",
+            "desc": "В воздухе после Exo Boots нажатие Space дает рывок."
+          },
+          {
+            "name": "Assault Burst",
+            "desc": "Regenerative Burst дает +25% скорости атаки на 4 сек."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Dexerto, mL7 & Kajor"
+      },
+      "brigitte": {
+        "minor": [
+          {
+            "name": "Morale Boost",
+            "desc": "Inspire длится на 3 сек дольше после Whip Shot."
+          },
+          {
+            "name": "Combat Medic",
+            "desc": "Удары в ближнем бою сокращают КД Repair Pack на 0.5 сек."
+          }
+        ],
+        "major": [
+          {
+            "name": "Inspiring Strike",
+            "desc": "Shield Bash дает +30% скорости и мгновенный Inspire."
+          },
+          {
+            "name": "Whiplash",
+            "desc": "Удар Whip Shot в стену наносит +50 урона."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Dexerto & Esports Insider"
+      },
+      "juno": {
+        "minor": [
+          {
+            "name": "Locked On",
+            "desc": "КД Pulsar Torpedoes -1 сек за каждого пораженного врага."
+          },
+          {
+            "name": "Familiar Vitals",
+            "desc": "Торпеды наводятся на союзников на 35% быстрее."
+          }
+        ],
+        "major": [
+          {
+            "name": "Lift Off",
+            "desc": "Martian Overboots позволяют делать тройной прыжок."
+          },
+          {
+            "name": "Faster Blaster",
+            "desc": "Во время Glide Boost бластер стреляет непрерывно."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Esports Insider"
+      },
+      "kiriko": {
+        "minor": [
+          {
+            "name": "Urgent Care",
+            "desc": "Скорость Healing Ofuda +50% к союзникам с крит. HP."
+          },
+          {
+            "name": "Fortune Teller",
+            "desc": "Попадания Kunai выпускают 2 Healing Ofuda."
+          }
+        ],
+        "major": [
+          {
+            "name": "Foxtrot",
+            "desc": "Suzu дает +100% скорости КД и +30% скорости на 2 сек."
+          },
+          {
+            "name": "Ready Step",
+            "desc": "Swift Step дает +40% скорости атаки и перезарядки на 3 сек."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Esports Insider"
+      },
+      "lucio": {
+        "minor": [
+          {
+            "name": "Beat Drop",
+            "desc": "Amp It Up активен во время Sound Barrier."
+          },
+          {
+            "name": "Soundwave Rider",
+            "desc": "Wall Ride усиливает Soundwave (+25% отбрасывание, +50% урон)."
+          }
+        ],
+        "major": [
+          {
+            "name": "Noise Violation",
+            "desc": "Радиус Crossfade +150% во время Amp It Up."
+          },
+          {
+            "name": "Accelerando",
+            "desc": "Скорость атаки +50% во время Amp It Up."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Esports Insider"
+      },
+      "moira": {
+        "minor": [
+          {
+            "name": "Ethical Nourishment",
+            "desc": "Первые 30 HP от Biotic Orb срабатывают мгновенно."
+          },
+          {
+            "name": "Destruction's Divide",
+            "desc": "Переключение Coalescence в чистый хил/урон (+25%)."
+          }
+        ],
+        "major": [
+          {
+            "name": "Phantom Step",
+            "desc": "Fade длится на 0.5 сек дольше, прыжок +50%."
+          },
+          {
+            "name": "Reversal",
+            "desc": "Повторная активация меняет направление Biotic Orb."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Esports Insider"
+      },
+      "zenyatta": {
+        "minor": [
+          {
+            "name": "Ascendance",
+            "desc": "Удержание двойного прыжка позволяет парить до 3 сек."
+          },
+          {
+            "name": "Transcendent Condemnation",
+            "desc": "Transcendence вешает Discord Orb на всех врагов вокруг."
+          }
+        ],
+        "major": [
+          {
+            "name": "Focused Destruction",
+            "desc": "Зарядка ПКМ на 20% быстрее, +1 сфера."
+          },
+          {
+            "name": "Dual Harmony",
+            "desc": "Вторая Harmony Orb (обе лечат по 70%)."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Esports Insider"
+      }
+    }
+  },
+  "apex": {
+    "seasonLabel": "Apex Legends · Season 31: Cipher · Данные на 28 ноября 2026",
+    "sourcesMeta": {
+      "keon": {
+        "name": "Keon",
+        "subtitle": "Weapon & Legend Tier Lists for Season 31 (YouTube, 10.11.2026 · #38 Solo Pred)",
+        "note": "Ранкед-мета от про-игрока: S-тир (Revenant, Pathfinder, Alter, Seer, Vantage, Gibraltar, Loba). Seer банят в ~60% матчей Diamond+.",
+        "url": "https://www.youtube.com/watch?v=ei116GsACOI",
+        "urlLabel": "Разбор Keon на YouTube"
+      },
+      "timpro": {
+        "name": "TimProVision",
+        "subtitle": "Apex Legends Season 31 Ranked Tier List (Esports.gg, 13.11.2026)",
+        "note": "Фокус на соревновательный ранкед с банами легенд в Diamond+: S-тир (Seer, Lifeline, Catalyst, Mad Maggie, Pathfinder, Loba).",
+        "url": "https://esports.gg/guides/apex-legends/apex-legends-tier-list/",
+        "urlLabel": "Гайд Esports.gg + TimProVision"
+      },
+      "epiccarry": {
+        "name": "Epiccarry S31",
+        "subtitle": "Apex Legends Tier List Season 31 Ranked (12.11.2026 · Консенсус 3 рейтингов)",
+        "note": "Учитывает реворк Crypto, баффы Revenant и Lifeline, нерф КД Loba и новую механику Strongholds.",
+        "url": "https://epiccarry.com/blogs/apex-legends-tier-list/",
+        "urlLabel": "Открыть Epiccarry S31"
+      },
+      "lfcarry": {
+        "name": "LFCarry Pred",
+        "subtitle": "Predator Top-100 Baseline & Cipher Meta (28.11.2026)",
+        "note": "Ранжирование по доле пиков в топ-100 Apex Predator: S ≥ 10% Pred PR (Loba, Axle, Pathfinder).",
+        "url": "https://lfcarry.com/guides/apex-legends-tier-list",
+        "urlLabel": "Открыть LFCarry S31"
+      }
+    },
+    "heroes": [
+      {
+        "id": "pathfinder",
+        "name": "Pathfinder",
+        "role": "Skirmisher",
+        "pr": 12.8,
+        "predPr": 20,
+        "wr": 49.3,
+        "games": 10764,
+        "tiers": {
+          "keon": "S",
+          "timpro": "S",
+          "epiccarry": "S",
+          "lfcarry": "S"
+        },
+        "note": "Абсолютный №1 по пикрейту (12.8% All Ranks, 20.0% Pred). 2 заряда крюка с плоским КД 20 сек и выбор класса Recon/Controller на перках."
+      },
+      {
+        "id": "loba",
+        "name": "Loba",
+        "role": "Support",
+        "pr": 5.7,
+        "predPr": 16.6,
+        "wr": 49.3,
+        "games": 8924,
+        "tiers": {
+          "keon": "S",
+          "timpro": "S",
+          "epiccarry": "S",
+          "lfcarry": "S"
+        },
+        "note": "Единогласный S-тир во всех 4 источниках. Несмотря на нерф КД в S31 (браслет 25→30с, ульта 120→150с), остается топ-саппортом для лута и ресетов."
+      },
+      {
+        "id": "revenant",
+        "name": "Revenant",
+        "role": "Assault",
+        "pr": 5.7,
+        "predPr": 15.3,
+        "wr": 48.1,
+        "games": 8218,
+        "tiers": {
+          "keon": "S",
+          "timpro": "A",
+          "epiccarry": "S",
+          "lfcarry": "A"
+        },
+        "note": "Огромный бафф в Season 31 (КД прыжка 20→15с, ульта 180→150с + новые перки Ever Lasting и No Escape). Keon взял на нем #38 Solo Pred."
+      },
+      {
+        "id": "octane",
+        "name": "Octane",
+        "role": "Skirmisher",
+        "pr": 7.4,
+        "predPr": 9.4,
+        "wr": 48,
+        "games": 5057,
+        "tiers": {
+          "keon": "A",
+          "timpro": "B",
+          "epiccarry": "A",
+          "lfcarry": "A"
+        },
+        "note": "Топ-2 по популярности на всех рангах (7.4%) и №1 в Bronze/Silver. Быстрые пуши с батутом и тройным прыжком."
+      },
+      {
+        "id": "alter",
+        "name": "Alter",
+        "role": "Skirmisher",
+        "pr": 3.3,
+        "predPr": 6.3,
+        "wr": 46.4,
+        "games": 3388,
+        "tiers": {
+          "keon": "S",
+          "timpro": "A",
+          "epiccarry": "A",
+          "lfcarry": "A"
+        },
+        "note": "S-тир у Keon: Void Nexus дает команде бесплатный откат после неудачного файта, а на синем перке можно взять Recon или Controller."
+      },
+      {
+        "id": "gibraltar",
+        "name": "Gibraltar",
+        "role": "Support",
+        "pr": 2.6,
+        "predPr": 4.7,
+        "wr": 46.3,
+        "games": 2535,
+        "tiers": {
+          "keon": "S",
+          "timpro": "A",
+          "epiccarry": "A",
+          "lfcarry": "A"
+        },
+        "note": "Keon называет его самой недооцененной легендой для ранкеда: купол (КД 13с) + быстрая перезарядка дробовиков делают его монстром ближнего боя."
+      },
+      {
+        "id": "mad-maggie",
+        "name": "Mad Maggie",
+        "role": "Assault",
+        "pr": 6.5,
+        "predPr": 4.2,
+        "wr": 46,
+        "games": 2261,
+        "tiers": {
+          "keon": "A",
+          "timpro": "S",
+          "epiccarry": "S",
+          "lfcarry": "A"
+        },
+        "note": "6.5% All-Ranks PR. Синергирует с метой CAR SMG (перк Gun Running) и баффнутыми дробовиками (EVA-8 с Disruptor Rounds)."
+      },
+      {
+        "id": "lifeline",
+        "name": "Lifeline",
+        "role": "Support",
+        "pr": 6.3,
+        "predPr": 3.1,
+        "wr": 46.8,
+        "games": 1657,
+        "tiers": {
+          "keon": "A",
+          "timpro": "S",
+          "epiccarry": "A",
+          "lfcarry": "C"
+        },
+        "note": "Большой бафф S31: D.O.C. лечит во время планирования, КД тактики 25→15с, на 3 уровне вернулся легендарный Revive Shield!"
+      },
+      {
+        "id": "seer",
+        "name": "Seer",
+        "role": "Recon",
+        "pr": 2.3,
+        "predPr": 2.7,
+        "wr": 50.7,
+        "games": 1439,
+        "tiers": {
+          "keon": "S",
+          "timpro": "S",
+          "epiccarry": "S",
+          "lfcarry": "A"
+        },
+        "note": "Главный кандидат на бан в Diamond+ (~60% банрейт по Keon). Моментальное сайленс-сканирование и 50.7% WR в Pred."
+      },
+      {
+        "id": "horizon",
+        "name": "Horizon",
+        "role": "Skirmisher",
+        "pr": 1.6,
+        "predPr": 2.3,
+        "wr": 49.8,
+        "games": 1255,
+        "tiers": {
+          "keon": "B",
+          "timpro": "B",
+          "epiccarry": "B",
+          "lfcarry": "A"
+        },
+        "note": "Вертикальная мобильность и 49.8% WR в Pred, но уступает Pathfinder и Alter по командной пользе."
+      },
+      {
+        "id": "bangalore",
+        "name": "Bangalore",
+        "role": "Assault",
+        "pr": 5.8,
+        "predPr": 2.1,
+        "wr": 40.9,
+        "games": 1129,
+        "tiers": {
+          "keon": "A",
+          "timpro": "A",
+          "epiccarry": "A",
+          "lfcarry": "A"
+        },
+        "note": "5.8% All-Ranks PR. Стабильный A-тир во всех 4 источниках: дымы для ресетов и быстрое поднятие с Medal of Honor."
+      },
+      {
+        "id": "crypto",
+        "name": "Crypto",
+        "role": "Recon",
+        "pr": 2.6,
+        "predPr": 2.1,
+        "wr": 52,
+        "games": 1119,
+        "tiers": {
+          "keon": "B",
+          "timpro": "B",
+          "epiccarry": "B",
+          "lfcarry": "B"
+        },
+        "note": "Главный реворк Season 31: батарея дрона 25с, авто-выпуск EMP одной кнопкой (до 125 урона по щитам) и 52.0% Pred WR! Лучше всего в трио-стаке."
+      },
+      {
+        "id": "valkyrie",
+        "name": "Valkyrie",
+        "role": "Recon",
+        "pr": 2.3,
+        "predPr": 1.6,
+        "wr": 51,
+        "games": 876,
+        "tiers": {
+          "keon": "B",
+          "timpro": "B",
+          "epiccarry": "B",
+          "lfcarry": "B"
+        },
+        "note": "51.0% Pred WR. После нерфа высоты ульты в S30 стала ситуативной, но в потных эндгеймах Supersonic по-прежнему спасает."
+      },
+      {
+        "id": "vantage",
+        "name": "Vantage",
+        "role": "Recon",
+        "pr": 2.9,
+        "predPr": 1.6,
+        "wr": 48.6,
+        "games": 843,
+        "tiers": {
+          "keon": "S",
+          "timpro": "A",
+          "epiccarry": "A",
+          "lfcarry": "A"
+        },
+        "note": "S-тир у Keon и A-тир везде: отличный контроль дистанции и бонус класса Controller на синем перке (реген щита в зоне)."
+      },
+      {
+        "id": "conduit",
+        "name": "Conduit",
+        "role": "Support",
+        "pr": 2.8,
+        "predPr": 1.2,
+        "wr": 52.2,
+        "games": 659,
+        "tiers": {
+          "keon": "A",
+          "timpro": "A",
+          "epiccarry": "A",
+          "lfcarry": "A"
+        },
+        "note": "Самый высокий винрейт в Pred Top-100 (52.2%)! Перки Concurrency + Instant Barrier делают ее лучшим сейв-саппортом в файтах."
+      },
+      {
+        "id": "axle",
+        "name": "Axle",
+        "role": "Skirmisher",
+        "pr": 2.9,
+        "predPr": 1.2,
+        "wr": 46.8,
+        "games": 633,
+        "tiers": {
+          "keon": "D",
+          "timpro": "A",
+          "epiccarry": "B",
+          "lfcarry": "S"
+        },
+        "note": "После 3 волн нерфов слайда и Nitro Gate в октябре сильно потеряла позиции у Keon (D), но на ПК (MnK) все еще играбельна."
+      },
+      {
+        "id": "sparrow",
+        "name": "Sparrow",
+        "role": "Recon",
+        "pr": 2.5,
+        "predPr": 1,
+        "wr": 48.2,
+        "games": 564,
+        "tiers": {
+          "keon": "B",
+          "timpro": "B",
+          "epiccarry": "B",
+          "lfcarry": "B"
+        },
+        "note": "Двойные прыжки, прыжки от стен и сильный скан через UAV-дротики."
+      },
+      {
+        "id": "wraith",
+        "name": "Wraith",
+        "role": "Skirmisher",
+        "pr": 6.5,
+        "predPr": 1,
+        "wr": 41.7,
+        "games": 516,
+        "tiers": {
+          "keon": "A",
+          "timpro": "A",
+          "epiccarry": "A",
+          "lfcarry": "B"
+        },
+        "note": "Топ-3 по популярности на всех рангах (6.5%). Быстрый портал (90с) и перк Phase Dome держат ее в A-тире."
+      },
+      {
+        "id": "catalyst",
+        "name": "Catalyst",
+        "role": "Controller",
+        "pr": 1.5,
+        "predPr": 0.9,
+        "wr": 43.8,
+        "games": 475,
+        "tiers": {
+          "keon": "A",
+          "timpro": "S",
+          "epiccarry": "A",
+          "lfcarry": "B"
+        },
+        "note": "Лучший Controller-класс в S31 (S-тир у TimProVision). Незаменима на E-District Night, Broken Moon и при захвате Strongholds."
+      },
+      {
+        "id": "caustic",
+        "name": "Caustic",
+        "role": "Controller",
+        "pr": 2,
+        "predPr": 0.7,
+        "wr": 41.4,
+        "games": 360,
+        "tiers": {
+          "keon": "A",
+          "timpro": "B",
+          "epiccarry": "B",
+          "lfcarry": "B"
+        },
+        "note": "Единственная легенда, способная открыть все 4 перка за матч. Силен в зданиях E-District и Broken Moon."
+      },
+      {
+        "id": "rampart",
+        "name": "Rampart",
+        "role": "Controller",
+        "pr": 1.1,
+        "predPr": 0.7,
+        "wr": 41.7,
+        "games": 355,
+        "tiers": {
+          "keon": "B",
+          "timpro": "B",
+          "epiccarry": "B",
+          "lfcarry": "C"
+        },
+        "note": "Усиленные стены и быстрая Sheila, но уступает Catalyst и Wattson в мобильных ротациях."
+      },
+      {
+        "id": "bloodhound",
+        "name": "Bloodhound",
+        "role": "Recon",
+        "pr": 2.5,
+        "predPr": 0.3,
+        "wr": 49.2,
+        "games": 183,
+        "tiers": {
+          "keon": "C",
+          "timpro": "D",
+          "epiccarry": "B",
+          "lfcarry": "C"
+        },
+        "note": "После реворка Allfather's Cloak в S30 хорош для новичков, но в Diamond+ заметно уступает Seer и Vantage."
+      },
+      {
+        "id": "mirage",
+        "name": "Mirage",
+        "role": "Support",
+        "pr": 1.8,
+        "predPr": 0.3,
+        "wr": 49,
+        "games": 145,
+        "tiers": {
+          "keon": "B",
+          "timpro": "C",
+          "epiccarry": "B",
+          "lfcarry": "B"
+        },
+        "note": "Невидимые ресы и приманки; Keon считает его немного недооцененным (B+), но в хай-ранге его легко читают."
+      },
+      {
+        "id": "newcastle",
+        "name": "Newcastle",
+        "role": "Support",
+        "pr": 0.9,
+        "predPr": 0.2,
+        "wr": 40.3,
+        "games": 134,
+        "tiers": {
+          "keon": "C",
+          "timpro": "B",
+          "epiccarry": "B",
+          "lfcarry": "C"
+        },
+        "note": "Возврат Revive Shield у Lifeline отнял часть его ниши; остается сильным только в руках опытных мейнов."
+      },
+      {
+        "id": "wattson",
+        "name": "Wattson",
+        "role": "Controller",
+        "pr": 1.9,
+        "predPr": 0.1,
+        "wr": 33.8,
+        "games": 74,
+        "tiers": {
+          "keon": "A",
+          "timpro": "A",
+          "epiccarry": "B",
+          "lfcarry": "C"
+        },
+        "note": "Заборы (35 урона) и генератор сильны в эндгейме, но новый EMP Crypto угрожает ее позициям."
+      },
+      {
+        "id": "fuse",
+        "name": "Fuse",
+        "role": "Assault",
+        "pr": 3.2,
+        "predPr": 0.1,
+        "wr": 38.9,
+        "games": 72,
+        "tiers": {
+          "keon": "B",
+          "timpro": "B",
+          "epiccarry": "B",
+          "lfcarry": "C"
+        },
+        "note": "3.2% All-Ranks PR. Отлично вскрывает позиции Catalyst и Strongholds, но слабее в прямых перестрелках против Mad Maggie."
+      },
+      {
+        "id": "ash",
+        "name": "Ash",
+        "role": "Skirmisher",
+        "pr": 2.4,
+        "predPr": 0.1,
+        "wr": 45.2,
+        "games": 62,
+        "tiers": {
+          "keon": "C",
+          "timpro": "C",
+          "epiccarry": "C",
+          "lfcarry": "C"
+        },
+        "note": "C-тир во всех 4 источниках: рывок откатывается слишком долго на фоне Pathfinder и Alter."
+      },
+      {
+        "id": "ballistic",
+        "name": "Ballistic",
+        "role": "Assault",
+        "pr": 0.5,
+        "predPr": 0.1,
+        "wr": 33.3,
+        "games": 39,
+        "tiers": {
+          "keon": "C",
+          "timpro": "D",
+          "epiccarry": "C",
+          "lfcarry": "C"
+        },
+        "note": "Самый низкий пикрейт (0.5%) и винрейт (33.3% Pred) в Season 31: не хватает мобильности и командной защиты."
+      }
+    ],
+    "maps": [
+      {
+        "rank": 1,
+        "name": "Storm Point",
+        "mode": "Ranked S31",
+        "pickShare": 33.3,
+        "matches": 0,
+        "url": "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+        "topHeroes": [
+          "Pathfinder",
+          "Vantage",
+          "Lifeline (пушки)",
+          "Loba"
+        ],
+        "tip": "Активна в Ranked Season 31 (ротация каждые 4.5 ч). Огромная соревновательная карта с Гравипушками; идеально для Hemlok/Nemesis и снайперов."
+      },
+      {
+        "rank": 2,
+        "name": "E-District Night",
+        "mode": "Ranked S31",
+        "pickShare": 33.3,
+        "matches": 0,
+        "url": "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+        "topHeroes": [
+          "Catalyst (Keon)",
+          "Caustic (Keon)",
+          "Lifeline (Keon)",
+          "Revenant"
+        ],
+        "tip": "Активна в Ranked Season 31. Плотная ночная городская застройка, много крыш и зданий — территория дробовиков (EVA-8) и контроллеров."
+      },
+      {
+        "rank": 3,
+        "name": "Broken Moon",
+        "mode": "Ranked S31",
+        "pickShare": 33.3,
+        "matches": 0,
+        "url": "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+        "topHeroes": [
+          "Catalyst (Keon)",
+          "Caustic (Keon)",
+          "Pathfinder",
+          "Alter"
+        ],
+        "tip": "Активна в Ranked Season 31. Быстрые зип-рельсы для ротаций, частые 3rd-party и бои за здания."
+      },
+      {
+        "rank": 4,
+        "name": "World's Edge",
+        "mode": "BR Pool",
+        "pickShare": 0,
+        "matches": 0,
+        "url": "https://bowchika.in/blogs/all/apex-legends-maps-ranked",
+        "topHeroes": [
+          "Pathfinder",
+          "Loba",
+          "Gibraltar",
+          "Mad Maggie"
+        ],
+        "tip": "#1 в рейтинге лучших карт для Ranked (Bowchika). В S30 вернули Sorting Factory и стройки Fragment."
+      },
+      {
+        "rank": 5,
+        "name": "Olympus",
+        "mode": "BR Pool",
+        "pickShare": 0,
+        "matches": 0,
+        "url": "https://bowchika.in/blogs/all/apex-legends-maps-ranked",
+        "topHeroes": [
+          "Pathfinder",
+          "Octane",
+          "Vantage",
+          "Loba"
+        ],
+        "tip": "Открытые пространства и быстрые ротации. В Wildcard ротации с 1 дек 2026 по 5 янв 2027."
+      },
+      {
+        "rank": 6,
+        "name": "Kings Canyon",
+        "mode": "BR Pool",
+        "pickShare": 0,
+        "matches": 0,
+        "url": "https://bowchika.in/blogs/all/apex-legends-maps-ranked",
+        "topHeroes": [
+          "Octane",
+          "Revenant",
+          "Mad Maggie",
+          "Seer"
+        ],
+        "tip": "Самая компактная карта для агрессивных файтов; крупный реворк Kings Canyon Evolved анонсирован на начало 2027 (Season 32)."
+      },
+      {
+        "rank": 7,
+        "name": "Thunderdome / Fragment / Skull Town",
+        "mode": "Mixtape",
+        "pickShare": 0,
+        "matches": 0,
+        "url": "https://epiccarry.com/blogs/apex-legends-new-season/",
+        "topHeroes": [
+          "Octane",
+          "Revenant",
+          "Mad Maggie",
+          "Wraith"
+        ],
+        "tip": "Ротация Team Deathmatch в Season 31 (3 ноя 2026 — 5 янв 2027)."
+      },
+      {
+        "rank": 8,
+        "name": "Production Yard / Barometer / Thunderdome",
+        "mode": "Mixtape",
+        "pickShare": 0,
+        "matches": 0,
+        "url": "https://epiccarry.com/blogs/apex-legends-new-season/",
+        "topHeroes": [
+          "Catalyst",
+          "Wattson",
+          "Caustic",
+          "Pathfinder"
+        ],
+        "tip": "Ротация режима Control в Season 31."
+      },
+      {
+        "rank": 9,
+        "name": "Skull Town / Wattson Pylon / Monument",
+        "mode": "Mixtape",
+        "pickShare": 0,
+        "matches": 0,
+        "url": "https://epiccarry.com/blogs/apex-legends-new-season/",
+        "topHeroes": [
+          "Pathfinder",
+          "Wraith",
+          "Octane"
+        ],
+        "tip": "Ротация режима Gun Run в Season 31."
+      }
+    ],
+    "perks": {
+      "bangalore": {
+        "minor": [
+          {
+            "name": "Cover Me",
+            "desc": "Лучший синий перк для ранкеда по Keon (усиливает прикрытие дымом)."
+          },
+          {
+            "name": "Альтернативный синий перк",
+            "desc": "Ситуативный выбор."
+          }
+        ],
+        "major": [
+          {
+            "name": "Medal of Honor",
+            "desc": "Быстрее поднимает союзников, а пассивное ускорение срабатывает при ноке тиммейта — идеально для ресета в дыму."
+          },
+          {
+            "name": "Альтернативный фиолетовый",
+            "desc": "Менее полезен для командного ресета."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Keon (Season 31)"
+      },
+      "revenant": {
+        "minor": [
+          {
+            "name": "Ever Lasting",
+            "desc": "Продлевает длительность ульты на +10 сек за каждый нок (можно держать ульту до минуты!)."
+          },
+          {
+            "name": "Альтернативный синий",
+            "desc": "Уступает Ever Lasting после баффа S31."
+          }
+        ],
+        "major": [
+          {
+            "name": "No Escape",
+            "desc": "Мгновенно откатывает прыжок Shadow Pounce, когда пассивка помечает лоу-ХП врага (25–30 HP)."
+          },
+          {
+            "name": "Silence",
+            "desc": "Приземление после прыжка выпускает импульс сайленса по площади."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Keon & EA S31 Notes"
+      },
+      "fuse": {
+        "minor": [
+          {
+            "name": "Pyrotechnics",
+            "desc": "Дает больше суммарного урона по отрядам в ранкеде."
+          },
+          {
+            "name": "Ult Cooldown",
+            "desc": "Сокращение КД ульты (менее важно в ранкеде)."
+          }
+        ],
+        "major": [
+          {
+            "name": "Big Bang",
+            "desc": "Увеличивает зону поражения тактики на 50%."
+          },
+          {
+            "name": "Sticky Bomb",
+            "desc": "Ускоряет перезарядку тактики при прилипании."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Keon (Season 31)"
+      },
+      "mad-maggie": {
+        "minor": [
+          {
+            "name": "Gun Running",
+            "desc": "Дает бонус скорости с ПП (идеально под мету CAR SMG в S31)."
+          },
+          {
+            "name": "Fireball",
+            "desc": "Брать, если играешь с дробовиком (у него уже есть пассивка скорости)."
+          }
+        ],
+        "major": [
+          {
+            "name": "Double Drill",
+            "desc": "Два заряда бура Riot Drill — лучший выбор для давления."
+          },
+          {
+            "name": "Big Drill",
+            "desc": "Увеличенный бур (хорош против Gibraltar и Newcastle)."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Keon (Season 31)"
+      },
+      "ballistic": {
+        "minor": [
+          {
+            "name": "Trap Mode",
+            "desc": "Позволяет ставить свистульку как ловушку (Keon предпочитает ее 3-му заряду)."
+          },
+          {
+            "name": "Extra Tactical Charge",
+            "desc": "Дополнительный заряд тактики."
+          }
+        ],
+        "major": [
+          {
+            "name": "Killing Time",
+            "desc": "Увеличивает длительность ульты Tempest."
+          },
+          {
+            "name": "Silence on Hit",
+            "desc": "Сайленс вместо перегрева (слабее в дуэлях)."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Keon (Season 31)"
+      },
+      "pathfinder": {
+        "minor": [
+          {
+            "name": "Field Research (Recon)",
+            "desc": "Дает сканирование маяков разведки (выбор №1, если в тиме нет Recon)."
+          },
+          {
+            "name": "Controller Perk",
+            "desc": "Дает сканирование кольца и реген щита в зоне (если уже есть Seer/Vantage)."
+          }
+        ],
+        "major": [
+          {
+            "name": "Healing Zip / Double Zip",
+            "desc": "Лучший соревновательный выбор для потных каток."
+          },
+          {
+            "name": "Landing Gear",
+            "desc": "Самый фановый и мобильный выбор для ранкеда (выбор Keon)."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 1,
+        "source": "Keon (Season 31)"
+      },
+      "wraith": {
+        "minor": [
+          {
+            "name": "Phase Dome",
+            "desc": "Безальтернативно лучший синий перк (защитный купол)."
+          },
+          {
+            "name": "Альтернативный синий",
+            "desc": "Значительно слабее Phase Dome."
+          }
+        ],
+        "major": [
+          {
+            "name": "Void Jumper",
+            "desc": "+2 сек в фазе и двойной прыжок внутри фазы — огромный контроль дистанции."
+          },
+          {
+            "name": "Fast Phase (-30% wind-up)",
+            "desc": "Почти мгновенный вход в фазу (отличная альтернатива)."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Keon (Season 31)"
+      },
+      "octane": {
+        "minor": [
+          {
+            "name": "-5 Stim Damage",
+            "desc": "Снижает урон по себе от первого стимулятора."
+          },
+          {
+            "name": "Альтернативный синий",
+            "desc": "Менее стабилен в файтах."
+          }
+        ],
+        "major": [
+          {
+            "name": "Triple Jump",
+            "desc": "Тройной прыжок с батута — максимальная польза для команды."
+          },
+          {
+            "name": "Альтернативный фиолетовый",
+            "desc": "Уступает командной мобильности Triple Jump."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Keon (Season 31)"
+      },
+      "horizon": {
+        "minor": [
+          {
+            "name": "Newt Scoot",
+            "desc": "Увеличивает скорость и мобильность (выбор Keon)."
+          },
+          {
+            "name": "Gravity Boots",
+            "desc": "Уступает Newt Scoot в ранкеде."
+          }
+        ],
+        "major": [
+          {
+            "name": "Knock Expert",
+            "desc": "Лучший выбор для агрессивных фрагов и продолжения файта."
+          },
+          {
+            "name": "Soft Landing Shield Regen",
+            "desc": "Реген щита после приземления (обычно проще хильнуться батареей в Q)."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Keon (Season 31)"
+      },
+      "ash": {
+        "minor": [
+          {
+            "name": "Longer Reach",
+            "desc": "Увеличивает дальность ульты Phase Breach (лучше, чем -30с КД)."
+          },
+          {
+            "name": "-30s Ult Cooldown",
+            "desc": "Сокращает КД ульты."
+          }
+        ],
+        "major": [
+          {
+            "name": "Double Tact",
+            "desc": "Два заряда тактического снейра — стабильнее в S31."
+          },
+          {
+            "name": "Greedy Snare",
+            "desc": "Потерял часть силы после изменений."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Keon (Season 31)"
+      },
+      "alter": {
+        "minor": [
+          {
+            "name": "Recon Class Perk",
+            "desc": "Выбирай, если в команде нет разведчика."
+          },
+          {
+            "name": "Controller Class Perk",
+            "desc": "Выбирай ради регена щитов в зоне, если в тиме уже есть Recon/Pathfinder."
+          }
+        ],
+        "major": [
+          {
+            "name": "Void Breacher",
+            "desc": "Безальтернативно лучший фиолетовый перк для пушей через стены."
+          },
+          {
+            "name": "Staring into the Void",
+            "desc": "Не окупается по сравнению с Void Breacher."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Keon (Season 31)"
+      },
+      "axle": {
+        "minor": [
+          {
+            "name": "Sliding Shooter",
+            "desc": "Лучший выбор на клавиатуре и мыши (MnK) для стрельбы в слайде."
+          },
+          {
+            "name": "Long Haul",
+            "desc": "Предпочтителен на геймпаде (так как в Nitro Gate нет аим-ассиста)."
+          }
+        ],
+        "major": [
+          {
+            "name": "Super Slider",
+            "desc": "Быстрее КД тактики и дополнительная активация — лучший фиолетовый перк."
+          },
+          {
+            "name": "Альтернативный фиолетовый",
+            "desc": "Уступает Super Slider."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Keon (Season 31)"
+      },
+      "bloodhound": {
+        "minor": [
+          {
+            "name": "Hidden Sight",
+            "desc": "Ульта перезаряжает скан, а скан в невидимости не выдает вашу позицию."
+          },
+          {
+            "name": "Альтернативный синий",
+            "desc": "Слабее Hidden Sight."
+          }
+        ],
+        "major": [
+          {
+            "name": "Hunter's Agility",
+            "desc": "Позволяет чаще иметь скан в файтах (надежнее повторного инвиза)."
+          },
+          {
+            "name": "Re-cloak",
+            "desc": "Стрельба лишь прерывает, а не ломает плащ."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Keon (Season 31)"
+      },
+      "crypto": {
+        "minor": [
+          {
+            "name": "Got Eyes On You",
+            "desc": "Враги остаются помеченными на 4 сек дольше (валлхак для всей команды в S31)."
+          },
+          {
+            "name": "Network Expansion",
+            "desc": "Увеличивает радиус EMP и пассивки."
+          }
+        ],
+        "major": [
+          {
+            "name": "Power Coupling",
+            "desc": "Быстрее заряжает EMP (в S31 EMP бьет на 125 щита в зоне видимости!)."
+          },
+          {
+            "name": "Charged Up",
+            "desc": "+10 сек к батарее дрона."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Keon & EA S31 Notes"
+      },
+      "valkyrie": {
+        "minor": [
+          {
+            "name": "Eyes in the Sky",
+            "desc": "Даже после нерфа дальности остается лучшим синим перком."
+          },
+          {
+            "name": "Альтернативный синий",
+            "desc": "Слабее Eyes in the Sky."
+          }
+        ],
+        "major": [
+          {
+            "name": "Supersonic",
+            "desc": "Ускоренный взлет ульты — обязателен в Diamond+, чтобы не сбили в воздухе."
+          },
+          {
+            "name": "Aerial Expert",
+            "desc": "Подходит только для низких рангов."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Keon (Season 31)"
+      },
+      "seer": {
+        "minor": [
+          {
+            "name": "Energizing Focus",
+            "desc": "Восстанавливает щит каждый раз при попадании сканом по врагу."
+          },
+          {
+            "name": "Альтернативный синий",
+            "desc": "Уступает регену щита."
+          }
+        ],
+        "major": [
+          {
+            "name": "Split Focus",
+            "desc": "Лучший фиолетовый перк в S31 (сильнее Home Base)."
+          },
+          {
+            "name": "Home Base",
+            "desc": "Перенесен на 3 уровень и уступает Split Focus."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Keon (Season 31)"
+      },
+      "vantage": {
+        "minor": [
+          {
+            "name": "Controlling My Prey",
+            "desc": "Дает перки Controller (доп. щит и реген щита внутри зоны)."
+          },
+          {
+            "name": "Альтернативный синий",
+            "desc": "Ситуативный выбор."
+          }
+        ],
+        "major": [
+          {
+            "name": "Herd Tracking",
+            "desc": "Безальтернативно лучший фиолетовый перк (левый) для контроля целей."
+          },
+          {
+            "name": "Альтернативный фиолетовый",
+            "desc": "Уступает Herd Tracking."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Keon (Season 31)"
+      },
+      "sparrow": {
+        "minor": [
+          {
+            "name": "Hunt Target",
+            "desc": "Ускорение к помеченным целям — лучший выбор для ранкеда."
+          },
+          {
+            "name": "Extra Traps",
+            "desc": "Лучше подходит для турниров (ALGS)."
+          }
+        ],
+        "major": [
+          {
+            "name": "Alternate Mode",
+            "desc": "Стабильнее приносит пользу в большинстве файтов (Keon)."
+          },
+          {
+            "name": "Life Siphon",
+            "desc": "Отхил — достойная альтернатива 50/50."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Keon (Season 31)"
+      },
+      "gibraltar": {
+        "minor": [
+          {
+            "name": "Thunderdome",
+            "desc": "Лучший синий перк — мощный эффект при входе врагов в купол."
+          },
+          {
+            "name": "Dome Healing",
+            "desc": "Слабее Thunderdome в S31."
+          }
+        ],
+        "major": [
+          {
+            "name": "Fast Shotguns",
+            "desc": "Ускорение перезарядки дробовиков (маст-хэв с Mastiff/EVA-8)."
+          },
+          {
+            "name": "Triple Bombardment",
+            "desc": "Брать, если играешь без дробовика."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Keon (Season 31)"
+      },
+      "lifeline": {
+        "minor": [
+          {
+            "name": "Improved Flight",
+            "desc": "Улучшает управление и дальность планирования (топ на Storm Point и E-District)."
+          },
+          {
+            "name": "Enhanced Radio",
+            "desc": "Увеличивает дистанцию назначения дрона D.O.C."
+          }
+        ],
+        "major": [
+          {
+            "name": "Revive Shield",
+            "desc": "Новинка S31: дрон D.O.C. ставит защитный щит при поднятии союзника!"
+          },
+          {
+            "name": "Ultimate Cooldown",
+            "desc": "Сокращает КД ульты на 60 сек."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Keon & EA S31 Notes"
+      },
+      "mirage": {
+        "minor": [
+          {
+            "name": "Boozle Eye",
+            "desc": "Лучший выбор после удаления ящиков поддержки."
+          },
+          {
+            "name": "Renaissance Man",
+            "desc": "Брать, только если команде критично нужны сканы маяков."
+          }
+        ],
+        "major": [
+          {
+            "name": "Me Two",
+            "desc": "Доп. ценность от приманок (50/50 по вкусу)."
+          },
+          {
+            "name": "Альтернативный фиолетовый",
+            "desc": "Тоже рабочий вариант."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Keon (Season 31)"
+      },
+      "loba": {
+        "minor": [
+          {
+            "name": "Wolf's Claws",
+            "desc": "Дает ускорение и быстрое доставание оружия после телепорта браслетом."
+          },
+          {
+            "name": "Альтернативный синий",
+            "desc": "Уступает мобильности Wolf's Claws."
+          }
+        ],
+        "major": [
+          {
+            "name": "Shield Regen on Teleport",
+            "desc": "Восстанавливает щиты после телепортации — идеально для агрессии и ресета."
+          },
+          {
+            "name": "Альтернативный фиолетовый",
+            "desc": "Менее полезен в бою."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Keon (Season 31)"
+      },
+      "newcastle": {
+        "minor": [
+          {
+            "name": "Ready to Rumble",
+            "desc": "Лучший синий перк для ранкеда."
+          },
+          {
+            "name": "Stronghold",
+            "desc": "Усиление стены."
+          }
+        ],
+        "major": [
+          {
+            "name": "Ultimate Savior",
+            "desc": "Регенерация щитов при использовании ульты — лучший выбор."
+          },
+          {
+            "name": "Defensive Line",
+            "desc": "Почти не используется в ранкеде."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Keon (Season 31)"
+      },
+      "conduit": {
+        "minor": [
+          {
+            "name": "Concurrency",
+            "desc": "Позволяет ставить две компактные ульты вместо одной большой."
+          },
+          {
+            "name": "Jammed Up",
+            "desc": "Увеличивает размер одной ульты."
+          }
+        ],
+        "major": [
+          {
+            "name": "Instant Barrier",
+            "desc": "Мгновенный щит — безальтернативно лучший после нерфа скорости хила."
+          },
+          {
+            "name": "Enduring",
+            "desc": "Уступает Instant Barrier в S31."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Keon (Season 31)"
+      },
+      "caustic": {
+        "minor": [
+          {
+            "name": "Breathe It In",
+            "desc": "Регенерация HP внутри газа — брать первым в ранкеде (позже откроются все 4 перка)."
+          },
+          {
+            "name": "Extra Traps",
+            "desc": "Увеличенный лимит ловушек (добирается позже по ходу матча)."
+          }
+        ],
+        "major": [
+          {
+            "name": "Gas Fighter",
+            "desc": "Усиливает бой внутри газа — брать первым на фиолетовом щите."
+          },
+          {
+            "name": "Второй фиолетовый",
+            "desc": "Добирается автоматически за урон газом."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Keon (Season 31)"
+      },
+      "wattson": {
+        "minor": [
+          {
+            "name": "Ultimate Conductor",
+            "desc": "Отличная синергия с Power Pylon для командной игры."
+          },
+          {
+            "name": "Support Perks",
+            "desc": "Хорошо подходит для соло-ранкеда."
+          }
+        ],
+        "major": [
+          {
+            "name": "Power Pylon",
+            "desc": "Усиленный генератор — лучший выбор в 3-стаке."
+          },
+          {
+            "name": "Energized Healer",
+            "desc": "Сильный выбор для соло-игры."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Keon (Season 31)"
+      },
+      "rampart": {
+        "minor": [
+          {
+            "name": "Locked and Loaded",
+            "desc": "Безальтернативно лучший синий перк."
+          },
+          {
+            "name": "Combat Reserve",
+            "desc": "Почти не выбирается игроками."
+          }
+        ],
+        "major": [
+          {
+            "name": "Ramped Up",
+            "desc": "Лучший выбор для активной игры в ранкеде (Keon)."
+          },
+          {
+            "name": "Rebuild Module",
+            "desc": "Отлично для жесткой обороны зданий в компетке."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Keon (Season 31)"
+      },
+      "catalyst": {
+        "minor": [
+          {
+            "name": "Ferro Door",
+            "desc": "Позволяет укреплять больше дверей — маст-хэв на E-District и Broken Moon."
+          },
+          {
+            "name": "Resilient Veil",
+            "desc": "Усиление стены."
+          }
+        ],
+        "major": [
+          {
+            "name": "Hidden Spikes",
+            "desc": "Более стабильный и прощающий выбор в ранкеде."
+          },
+          {
+            "name": "Ferro Frenzy",
+            "desc": "Требует точного попадания шипами."
+          }
+        ],
+        "metaMinor": 0,
+        "metaMajor": 0,
+        "source": "Keon (Season 31)"
+      }
+    }
+  }
+}
