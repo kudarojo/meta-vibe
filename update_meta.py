@@ -55,8 +55,8 @@ def fetch_game_update(client: genai.Client, game_key: str, current_data: dict) -
         prompt = f"""
 Сегодня {today}. Используя Google Search, обнови актуальные данные по мете Overwatch (текущий сезон):
 1. Проверь свежую статистику Counterwatch (counterwatch.gg/stats/overwatch/tier-list и /maps): Win Rate, Pick Rate, K/10, D/10, A/10, тиры S-F и популярность карт.
-2. Проверь актуальные тир-листы популярных стримеров (mL7, Apply, Kajor) и Mobalytics.
-3. Проверь актуальные Minor и Major перки героев.
+2. Проверь актуальные тир-листы популярных сайтов: Mobalytics (mobalytics.gg/overwatch/tier-lists/standard), Counterwatch Live (counterwatch.gg/stats/overwatch/tier-list), OWTICS.GG (owtics.gg/en-US/hero) и официальную статистику Blizzard (overwatch.blizzard.com/ru-ru/rates/?input=PC&map=all-maps&region=Europe&role=All&rq=0&tier=All).
+3. Проверь актуальные Minor и Major перки героев по owperks.com/en с русскими (nameRu) и английскими (name) названиями.
 
 Возьми текущую структуру JSON ниже и верни ТОЛЬКО валидный JSON-объект (без markdown-разметки ```json) с обновленными значениями `seasonLabel`, `sourcesMeta`, `heroes`, `maps`, `perks`. Сохрани все ключи схемы без изменений.
 
@@ -67,8 +67,8 @@ def fetch_game_update(client: genai.Client, game_key: str, current_data: dict) -
         prompt = f"""
 Сегодня {today}. Используя Google Search, обнови актуальные данные по мете Apex Legends (текущий сезон):
 1. Проверь свежие пикрейты на Apex Legends Status (apexlegendsstatus.com/game-stats/legends-pick-rates) и статистику Predator Top-100 (pick rate, win rate).
-2. Проверь свежие тир-листы стримеров/аналитиков (Keon, TimProVision / Esports.gg, Epiccarry, LFCarry).
-3. Проверь текущую Ranked-ротацию карт (EA patch notes) и лучшие перки синего/фиолетового щита для всех 28 легенд.
+2. Проверь свежие тир-листы и статистику на ApexRanked (apexranked.com/?platform=PC и apexranked.com/meta) и Apex Legends Status (apexlegendsstatus.com).
+3. Проверь текущую Ranked-ротацию и список всех 6 карт режима Battle Royale (https://apexlegendsstatus.com/algs/map-analytics) и лучшие перки синего/фиолетового щита по https://apexperks.com/en для всех 28 легенд с русскими (nameRu) и английскими (name) названиями.
 
 Возьми текущую структуру JSON ниже и верни ТОЛЬКО валидный JSON-объект (без markdown-разметки ```json) с обновленными значениями `seasonLabel`, `sourcesMeta`, `heroes`, `maps`, `perks`. Сохрани все ключи схемы без изменений.
 
