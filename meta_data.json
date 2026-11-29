@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T14:20:00Z",
+  "updatedAt": "2026-11-29T16:35:00Z",
   "ow": {
     "seasonLabel": "Overwatch · Season 5 / 5.5 · Данные на 28 ноября 2026",
     "sourcesMeta": {
@@ -3337,7 +3337,56 @@
         "metaMajor": 0,
         "source": "OWPerks.com"
       }
-    }
+    },
+    "news": [
+      {
+        "date": "16 ноября 2026",
+        "dateEn": "Nov 16, 2026",
+        "tag": "Hotfix",
+        "tagRu": "Срочное исправление",
+        "title": "Обновление Overwatch — 16 ноября 2026 (Соревновательная игра 6v6)",
+        "titleEn": "Overwatch Retail Patch Notes — November 16, 2026",
+        "summary": "В 6v6 Open Queue максимальный размер группы с игроками ранга «Чемпион» уменьшен с 4 до 3 — теперь он совпадает с ограничением узких групп в 5v5 Role Queue. Коды повторов от 3 ноября остаются в силе.",
+        "summaryEn": "Reduced maximum group width including Champion players from 4 to 3 in 6v6 Open Queue, matching 5v5 Role Queue Narrow groups. Replay codes from Nov 3 remain valid.",
+        "bullets": [
+          "6v6 Open Queue: лимит группы с рангом «Чемпион» снижен с 4 до 3 игроков.",
+          "Коды повторов патча от 3 ноября 2026 работают без сброса."
+        ],
+        "url": "https://overwatch.blizzard.com/ru-ru/news/patch-notes/"
+      },
+      {
+        "date": "5 ноября 2026",
+        "dateEn": "Nov 5, 2026",
+        "tag": "Patch",
+        "tagRu": "Хотфикс баланса",
+        "title": "Обновление для Overwatch — 5 ноября 2026 г.",
+        "titleEn": "Overwatch Hotfix Update — November 5, 2026",
+        "summary": "Усиление мобильности Тарана и срочные исправления ошибок героев и режима «Стадион».",
+        "summaryEn": "Wrecking Ball grappling mobility buff plus hero and Stadium bug fixes.",
+        "bullets": [
+          "БАФФ · Таран: базовая макс. скорость сматывания «Кошки» +15%, теперь действуют ускорения от союзников.",
+          "ФИКС · D.Mon: исправлена ошибка воскрешения без заряда суперспособности для вызова мехи.",
+          "ФИКС · Стадион: исправлено некорректное отображение статистики и окон."
+        ],
+        "url": "https://overwatch.blizzard.com/ru-ru/news/patch-notes/"
+      },
+      {
+        "date": "3 ноября 2026",
+        "dateEn": "Nov 3, 2026",
+        "tag": "Major",
+        "tagRu": "Крупный патч S5.5",
+        "title": "Обновление середины 5-го сезона Overwatch (Баланс + События)",
+        "titleEn": "Overwatch Season 5 Midseason Patch (Balance + Events)",
+        "summary": "Крупные правки баланса 16 героев, усиление Brawl-танков, нерфы D.Mon, Догмата, Реактивной Кисы и Сомбры, а также старт событий «Захват власти» и «Поддержка OWCS World Finals».",
+        "summaryEn": "Major balance pass across 16 heroes, Brawl tank buffs, nerfs to D.Mon, Doctrine, Jetpack Cat & Sombra, plus Power Grab and OWCS World Finals events.",
+        "bullets": [
+          "БАФФЫ · Королева Стервятников (HP 375→425, КД Карнажа 9→7с), Мауга (броня 125→150, горение 15→20), Жнец (HP 275→300), Бригитта (Воодушевление 12→15, КД 1.25→1с), Иллари (заряд 0.65→0.575с, пилон 40→50), Раматтра (патроны 100→125).",
+          "НЕРФЫ · D.Mon (вампиризм Сверхвыпада 150%→125%, урон Двигателей 15→0), Догмат (КД завесы 8→10с, интервал огня 0.6→0.65с), Реактивная Киса (HP 225→200, реген топлива 25%→20%/с), Сомбра (Хотфикс 12→10с, Киберпространство 50%→40%), Гэндзи (Отражение 2→1.5с), Ана (урон гранаты 90→60), Вендетта (скорость прыжка 11→9.5).",
+          "СОБЫТИЯ · «Захват власти» (3 ноя — 7 дек), «Поддержка OWCS World Finals» (24 ноя — 7 дек, финалы 2–6 дек), «Начало раскопок» и улучшенное обнаружение вредительства."
+        ],
+        "url": "https://overwatch.blizzard.com/ru-ru/news/patch-notes/"
+      }
+    ]
   },
   "apex": {
     "seasonLabel": "Apex Legends · Season 31: Cipher · Данные на 28 ноября 2026",
@@ -4884,6 +4933,83 @@
         "metaMajor": 0,
         "source": "ApexPerks.com"
       }
-    }
+    },
+    "news": [
+      {
+        "date": "5 ноября 2026",
+        "dateEn": "Nov 5, 2026",
+        "tag": "Event",
+        "tagRu": "Событие",
+        "title": "Переживите нападение Годзиллы в Apex Legends | Событие «Годзилла»",
+        "titleEn": "Survive Godzilla Attacks in Apex Legends | Godzilla Event",
+        "summary": "Ограниченный по времени режим «Годзилла атакует» на карте Место бури (10 ноября — 1 декабря 2026) с тематическими испытаниями и наградами.",
+        "summaryEn": "Limited-time Godzilla Attacks takeover on Storm Point (Nov 10 – Dec 1, 2026) with event challenges and cosmetics.",
+        "bullets": [
+          "Особый режим «Место бури — Годзилла атакует» активен с 10 ноября по 1 декабря 2026.",
+          "С 1 декабря 2026 по 5 января 2027 запускается ротация режима «Джокер» (Олимп, Е Квартал, Расколотая луна)."
+        ],
+        "url": "https://www.ea.com/ru/games/apex-legends/apex-legends/news"
+      },
+      {
+        "date": "2 ноября 2026",
+        "dateEn": "Nov 2, 2026",
+        "tag": "Major",
+        "tagRu": "Патчноут S31",
+        "title": "Описание обновления Apex Legends: «Шифр» (Сезон 31)",
+        "titleEn": "Apex Legends: Cipher Patch Notes (Season 31)",
+        "summary": "Запуск Сезона 31: блокировка легенд в Diamond+, «Ведомый» с двух рук (Akimbo Wingman), Бастионы, реворк Крипто, усиления Ревенанта и Лайфлайн, нерф Лобы.",
+        "summaryEn": "Season 31 launch: Legend Bans in Diamond+, Akimbo Wingman, Strongholds, Crypto rework, Revenant & Lifeline buffs, Loba cooldown nerf.",
+        "bullets": [
+          "НОВИНКИ · Блокировка легенд в лобби Diamond+, «Ведомый» с двух рук (Akimbo Wingman), Бастионы (Strongholds) и новый мифический Volt.",
+          "БАФФЫ · Крипто (реворк дрона с батареей и быстрый EMP), Ревенант (КД тактики 20→15с, ульта 180→150с), Лайфлайн (КД дрона 25→15с, возврат Revive Shield на 3 уровне).",
+          "НЕРФЫ и КАРТЫ · Лоба (КД браслета 25→30с); ротация Ranked S31: Место бури, Е Квартал, Расколотая луна."
+        ],
+        "url": "https://www.ea.com/ru/games/apex-legends/apex-legends/news/cipher-patch-notes"
+      },
+      {
+        "date": "29 октября 2026",
+        "dateEn": "Oct 29, 2026",
+        "tag": "Patch",
+        "tagRu": "Заметки дизайнера",
+        "title": "Заметки дизайнера «Шифра» и Дорожная карта 2026–2027",
+        "titleEn": "Cipher Game Updates & Road Ahead Check-In",
+        "summary": "Подробности реворка Крипто, механики банов в рейтинге и официальный анонс переработки карты Kings Canyon Evolved на Сезон 32 (начало 2027).",
+        "summaryEn": "Deep dive into Crypto's firmware upgrade, Ranked Legend Bans, and official announcement of Kings Canyon Evolved for Season 32 (early 2027).",
+        "bullets": [
+          "Анонсирован крупный реворк карты Kings Canyon Evolved на начало 2027 года (Сезон 32).",
+          "Разъяснение системы голосования за бан легенд в рейтинговых матчах Diamond+."
+        ],
+        "url": "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-game-updates"
+      },
+      {
+        "date": "8 октября 2026",
+        "dateEn": "Oct 8, 2026",
+        "tag": "Event",
+        "tagRu": "Событие",
+        "title": "Событие «Кровный пакт» (Blood Pact): Звери против Демонов",
+        "titleEn": "Fight for Beasts or Demons in the Blood Pact Event",
+        "summary": "Хэллоуинское событие в режиме «Джокер» (13 окт — 3 ноя) с фракционными способностями, ночным Каньоном Кингс и техническими исправлениями.",
+        "summaryEn": "Wildcard faction event (Oct 13 – Nov 3) on haunted Kings Canyon with Beasts & Demons Wild Cards and stability fixes.",
+        "bullets": [
+          "Новые фракционные карточки «Звери» и «Демоны» в режиме Wildcard.",
+          "Исправлены проблемы с загрузкой языковых пакетов и стабильностью порталов."
+        ],
+        "url": "https://www.ea.com/games/apex-legends/apex-legends/news/blood-pact-event"
+      },
+      {
+        "date": "24 сентября 2026",
+        "dateEn": "Sep 24, 2026",
+        "tag": "Patch",
+        "tagRu": "Безопасность",
+        "title": "В Apex Legends начинает работать EA Javelin Anticheat",
+        "titleEn": "EA Javelin Anticheat Coming to Apex Legends",
+        "summary": "Внедрение новой системы античита EA Javelin для защиты матчей на ПК и усиления контроля на консолях.",
+        "summaryEn": "Rollout of EA Javelin Anticheat on PC alongside expanded console anti-cheat measures.",
+        "bullets": [
+          "Усиленная защита рейтинговых и турнирных матчей на базе EA Javelin Anticheat."
+        ],
+        "url": "https://www.ea.com/ru/games/apex-legends/apex-legends/news/javelin-anticheat-announcement"
+      }
+    ]
   }
 }

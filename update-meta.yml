@@ -1,37 +1,52 @@
-name: Update Overwatch & Apex Meta
+name: Daily META VIBE Auto-Update
 
 on:
   schedule:
-    # Каждую среду в 12:00 UTC (сразу после вторничных патчей Blizzard и Respawn)
-    - cron: '0 12 * * 3'
-  workflow_dispatch: # Кнопка ручного запуска в любой момент
+    # Ежедневное автообновление в 12:00 UTC (15:00 по МСК)
+    - cron: '0 12 * * *'
+  workflow_dispatch: # Кнопка ручного запуска во вкладке Actions
 
 permissions:
   contents: write
 
+concurrency:
+  group: meta-vibe-daily-update
+  cancel-in-progress: true
+
 jobs:
   update-meta:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
-      - name: Set up Python
+      - name: Set up Python 3.11
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+          cache: 'pip'
 
-      - name: Install dependencies
+      - name: Install Python dependencies
         run: pip install -r requirements.txt
 
-      - name: Update meta_data.json via Gemini API + Google Search
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Install Playwright Chromium & system deps
+        run: playwright install --with-deps chromium
+
+      - name: Run META VIBE Hybrid Parser (Overwatch & Apex Legends)
         run: python scripts/update_meta.py
 
-      - name: Commit and push updated data
+      - name: Commit and push updated data/meta_data.json
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/meta_data.json
-          git diff --staged --quiet || (git commit -m "Auto-update Overwatch & Apex meta $(date -u +'%Y-%m-%d')" && git push)
+          if ! git diff --staged --quiet; then
+            git commit -m "Auto-update META VIBE data ($(date -u +'%Y-%m-%d'))"
+            git pull --rebase origin main || true
+            git push
+          else
+            echo "No changes to commit."
+          fi
